@@ -5,7 +5,9 @@
 }
 
 #navbarMenu .container {
-    gap: 5em;
+    gap: 4em;
+    font-size: Large;
+    font-family: var(--font-sport);
 }
 
 #header {
@@ -19,6 +21,7 @@
     color: #2858a5;
     font-size: 1rem;
     font-weight: 700;
+    font-family: var(--font-sport);
 }
 
 .games-button:hover {
