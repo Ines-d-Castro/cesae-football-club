@@ -1,0 +1,148 @@
+﻿.site-footer {
+  width: 100%;
+  color: #f7f4fa;
+  min-height: 330px;
+  background: #0d071b;
+  box-sizing: border-box;
+  padding: 42px 3.55% 36px;
+  font-family: Arial, sans-serif;
+}
+
+.site-footer-main {
+  gap: 48px;
+  display: grid;
+  min-height: 214px;
+  align-items: start;
+  grid-template-columns: 1.45fr 2.8fr;
+}
+
+.site-footer-identity {
+  gap: 12px;
+  color: inherit;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.site-footer-identity img {
+  width: 62px;
+  height: 56px;
+  display: block;
+  object-fit: contain;
+}
+
+.site-footer-identity span {
+  gap: 3px;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-footer-identity strong {
+  line-height: 1;
+  font-size: 32px;
+  font-family: var(--font-sport, sans-serif);
+}
+
+.site-footer-identity small {
+  color: #aaa4b3;
+  font-size: 14px;
+  letter-spacing: .04em;
+}
+
+.site-footer-brand > p {
+  color: #b9b3c1;
+  font-size: 16px;
+  line-height: 1.35;
+  margin: 22px 0 31px;
+}
+
+.site-footer-slogan {
+  font-size: 14px;
+  font-weight: 700;
+  color: #83e9f4;
+  text-decoration: none;
+}
+
+.site-footer-links {
+  gap: 32px;
+  display: grid;
+  padding-top: 8px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.site-footer-links section {
+  gap: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.site-footer-links h2 {
+  color: #fff;
+  margin: 0 0 1px;
+  font-size: 24px;
+  font-weight: 800;
+  font-family: var(--font-sport, sans-serif);
+}
+
+.site-footer-links a {
+  font-size: 16px;
+  color: #b9b3c1;
+  text-decoration: none;
+}
+
+.site-footer-links a:hover,
+.site-footer-slogan:hover {
+  color: #83e9f4;
+}
+
+.site-footer-bottom {
+  padding-top: 23px;
+  text-align: center;
+  border-top: 1px solid #292333;
+}
+
+.site-footer-bottom p {
+  margin: 0;
+  font-size: 14px;
+  color: #aaa4b3;
+}
+
+@media (max-width: 700px) {
+  .site-footer {
+    min-height: 0;
+    padding: 36px 24px 24px;
+  }
+
+  .site-footer-main {
+    gap: 35px;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    padding-bottom: 36px;
+    flex-direction: column;
+    justify-content: center;
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer-brand {
+    text-align: center;
+  }
+
+  .site-footer-links {
+    gap: 16px;
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer-links section {
+    gap: 13px;
+    align-items: center;
+  }
+}
+
+@media (max-width: 420px) {
+  .site-footer-links {
+    row-gap: 28px;
+    grid-template-columns: 1fr;
+  }
+}
