@@ -1,6 +1,9 @@
-.site-header,
-#navbarMenu {
+﻿.site-header {
     min-height: 48px;
+    background: linear-gradient(105deg, #2864f5, #00b8c8 48%, #ed00a4);
+}
+
+#navbarMenu {
     background: linear-gradient(105deg, #2864f5, #00b8c8 48%, #ed00a4);
 }
 
@@ -78,3 +81,4 @@
 .menu-button:focus {
     box-shadow: none;
 }
+
