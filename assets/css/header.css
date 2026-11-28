@@ -1,11 +1,16 @@
-.site-header,
-#navbarMenu {
+﻿.site-header {
     min-height: 48px;
     background: linear-gradient(105deg, #2864f5, #00b8c8 48%, #ed00a4);
 }
 
+#navbarMenu {
+    background: linear-gradient(105deg, #2864f5, #00b8c8 48%, #ed00a4);
+}
+
 #navbarMenu .container {
-    gap: 5em;
+    gap: 4em;
+    font-size: Large;
+    font-family: var(--font-sport);
 }
 
 #header {
@@ -19,6 +24,7 @@
     color: #2858a5;
     font-size: 1rem;
     font-weight: 700;
+    font-family: var(--font-sport);
 }
 
 .games-button:hover {
@@ -75,3 +81,4 @@
 .menu-button:focus {
     box-shadow: none;
 }
+

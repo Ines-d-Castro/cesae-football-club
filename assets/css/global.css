@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700;800;900&display=swap');
+
+:root {
+    --font-sport: 'Saira Condensed', sans-serif;
+}
+
+body {
+    color: whitesmoke;
+    font-family: Arial, sans-serif;
+}
