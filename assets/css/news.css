@@ -1,3 +1,5 @@
+/* Carrossel de Notícias */
+
 .noticia-card {
   overflow: hidden;
   border-radius: 6px;
@@ -70,5 +72,35 @@
 
   #carrosselNoticias .carousel-item > img {
     height: 350px;
+  }
+}
+
+/* Cards de noticias */
+.noticias-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 1.5rem;
+}
+
+.noticias-grid .card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.noticias-grid .card-img-top {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.noticias-grid .card-body {
+  flex: 1;
+}
+
+@media (max-width: 767px) {
+  .noticias-grid {
+    grid-template-columns: 1fr;
   }
 }
