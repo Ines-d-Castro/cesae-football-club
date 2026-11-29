@@ -1,4 +1,26 @@
 /* Carrossel de Notícias */
+body {
+  font-family: 'Saira Condensed', sans-serif;
+}
+
+
+.noticcia-caminho{
+  font-size: 12px;
+}
+
+.noticia-intro{
+  font-size: 16px;
+}
+
+.noticia-destaque > .container > h1 {
+  font-size: 36px;
+}
+
+
+.noticia-slide-texto .noticia-categoria {
+  font-size: 12px;
+}
+
 
 .noticia-card {
   overflow: hidden;
@@ -46,7 +68,7 @@
 
 .noticia-slide-texto h2 {
   margin: 0 0 16px;
-  font-size: 20px;
+  font-size: 24px;
   line-height: 1.25;
   text-transform: uppercase;
 }
@@ -54,7 +76,7 @@
 .noticia-slide-texto > p:last-child {
   margin: 0;
   color: #c7c4d1;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.4;
 }
 
@@ -103,4 +125,23 @@
   .noticias-grid {
     grid-template-columns: 1fr;
   }
+}
+
+.noticia-subtitulo {
+  margin: 70px 0 48px;
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+a:hover {
+  transform: scale(1.05);
 }
