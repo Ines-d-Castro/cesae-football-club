@@ -4,7 +4,7 @@ body {
 }
 
 
-.noticcia-caminho{
+.noticia-caminho{
   font-size: 12px;
 }
 
@@ -144,4 +144,73 @@ a {
 
 a:hover {
   transform: scale(1.05);
+}
+
+/* cartão de subscrição */
+
+.newsletter {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 32px;
+  align-items: start;
+  margin: 70px 0;
+  padding: 28px;
+  border-radius: 12px;
+  background: linear-gradient(110deg, #2864f5, #08b7ce 55%, #ec009c);
+  color: #fff;
+}
+
+.newsletter-texto h2 {
+  margin: 0 0 12px;
+  font-size: 24px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.newsletter-texto p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.newsletter-form {
+  display: grid;
+  gap: 10px;
+}
+
+.newsletter-form input,
+.newsletter-form button {
+  min-height: 42px;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font: inherit;
+}
+
+.newsletter-form input {
+  background: #fff;
+  color: #100a25;
+}
+
+.newsletter-form button {
+  background: #100a25;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: left;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.newsletter-form button:hover {
+  background: #241447;
+}
+
+.newsletter-form small {
+  font-size: 10px;
+}
+
+@media (max-width: 700px) {
+  .newsletter {
+    grid-template-columns: 1fr;
+  }
 }
