@@ -1,0 +1,327 @@
+body {
+  background: #fff;
+  color: #100a25;
+}
+
+/* Título e conteúdo introdutório */
+.history-heading {
+  padding-top: 60px;
+  padding-bottom: 32px;
+}
+
+.history-breadcrumb {
+  margin-bottom: 28px;
+  color: #777486;
+  font-size: 12px;
+}
+
+.history-heading h1,
+.history-ending {
+  color: #100a25;
+  font-family: var(--font-sport);
+  font-size: clamp(36px, 5vw, 58px);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.history-heading > p:last-child {
+  color: #777486;
+  font-size: 18px;
+}
+
+/* Imagem de destaque */
+.history-hero {
+  position: relative;
+  height: 420px;
+  overflow: hidden;
+  border-radius: 12px;
+  color: #fff;
+}
+
+.history-hero img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.history-hero::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: linear-gradient(transparent, rgb(16 10 37 / 90%));
+}
+
+.history-hero-text {
+  position: absolute;
+  z-index: 1;
+  right: 32px;
+  bottom: 32px;
+  left: 32px;
+}
+
+.history-hero-text span {
+  color: #2864f5;
+  font-family: var(--font-sport);
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.history-hero-text h2 {
+  font-family: var(--font-sport);
+  font-size: clamp(36px, 5vw, 58px);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+/* Introdução à história */
+.history-intro {
+  position: relative;
+  display: grid;
+  min-height: 360px;
+  margin: 70px 0;
+  place-items: center;
+  overflow: hidden;
+  color: #fff;
+}
+
+.history-intro img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  filter: brightness(45%) grayscale(100%);
+}
+
+.history-intro p {
+  z-index: 1;
+  width: min(520px, 85%);
+  margin: 0;
+  text-align: center;
+}
+
+/* Fundo e espaço da timeline */
+.history-timeline {
+  padding: 30px 0;
+  background-color: #f0f2f5;
+}
+
+/* Barra sólida e continuação tracejada */
+.main-timeline-2 {
+  --timeline-x: 50%;
+  position: relative;
+}
+
+.main-timeline-2::after,
+.main-timeline-2::before {
+  position: absolute;
+  left: var(--timeline-x);
+  width: 3px;
+  transform: translateX(-50%);
+  content: "";
+}
+
+.main-timeline-2::after {
+  top: 0;
+  bottom: 0;
+  background: linear-gradient(
+    180deg,
+    #100a25 0%,
+    #08b7ce 55%,
+    #ec009c 100%
+  );
+}
+
+.main-timeline-2::before {
+  top: 100%;
+  height: 45px;
+  background: repeating-linear-gradient(
+    to bottom,
+    #ec009c 0 5px,
+    transparent 5px 10px
+  );
+}
+
+/* Contentores dos cartões e círculos */
+.timeline-2 {
+  position: relative;
+  width: 50%;
+  background-color: inherit;
+}
+
+.timeline-2::after {
+  position: absolute;
+  top: 15px;
+  right: -11px;
+  z-index: 1;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #100a25, #08b7ce 55%, #ec009c);
+  content: "";
+}
+
+.left-2 {
+  left: 0;
+  padding: 0 40px 20px 0;
+}
+
+.right-2 {
+  left: 50%;
+  padding: 0 0 20px 40px;
+}
+
+.right-2::after {
+  left: -14px;
+}
+
+/* Cartões da timeline */
+.history-timeline .card {
+  overflow: hidden;
+  border: 0;
+  border-radius: 12px;
+  background: #f8f9fc;
+  color: #100a25;
+}
+
+.history-timeline .card img {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.history-timeline .card h4 {
+  color: #100a25;
+  font-family: var(--font-sport);
+  font-weight: 800;
+}
+
+.history-timeline .card p {
+  color: #777486;
+}
+
+.history-timeline .card .timeline-year {
+  color: #2864f5;
+  font-family: var(--font-sport);
+  font-size: 24px;
+  font-weight: 800;
+}
+
+/* Texto de continuidade */
+.history-continuation {
+  max-width: 650px;
+  margin: 60px auto 0;
+  color: #777486;
+  font-size: 17px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Bloco final */
+.history-cta {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 32px;
+  align-items: center;
+  margin: 70px 0;
+  padding: 40px;
+  border-radius: 12px;
+  background: #100a25;
+  color: #fff;
+}
+
+.history-cta img {
+  width: min(220px, 100%);
+  justify-self: center;
+}
+
+.history-cta h2,
+.history-ending {
+  font-family: var(--font-sport);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.history-cta a {
+  display: inline-block;
+  margin-top: 18px;
+  border-radius: 8px;
+  padding: 12px 18px;
+  background: linear-gradient(110deg, #2864f5, #08b7ce 55%, #ec009c);
+  color: #fff;
+  text-decoration: none;
+}
+
+.history-ending {
+  margin: 60px 0;
+}
+
+/* Zoom das imagens no modal */
+.history-timeline .foto-modal-trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.foto-modal-imagem {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 80vh;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+/* Remove as setas dos cartões */
+.left-2::before,
+.right-2::before {
+  display: none;
+}
+
+/* Ajustes para ecrãs pequenos */
+@media screen and (max-width: 600px) {
+  .main-timeline-2 {
+    --timeline-x: 31px;
+  }
+
+  .timeline-2 {
+    width: 100%;
+    padding-right: 25px;
+    padding-left: 70px;
+  }
+
+  .left-2::after,
+  .right-2::after {
+    right: auto;
+    left: 18px;
+  }
+
+  .right-2 {
+    left: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .history-hero {
+    height: 300px;
+  }
+
+  .history-cta {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .history-timeline .card img {
+    height: 220px;
+  }
+}

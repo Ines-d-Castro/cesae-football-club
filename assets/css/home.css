@@ -1,0 +1,7 @@
+/*CSS do bg image do hero section*/
+.hero {
+  height: 100vh;
+  background:
+    linear-gradient(rgba(10, 8, 30, 0.25), rgba(10, 8, 30, 0.65)),
+    url("../img/estadio-cesae.webp") center / cover no-repeat;
+}

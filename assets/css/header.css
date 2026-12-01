@@ -1,0 +1,84 @@
+﻿.site-header {
+    min-height: 48px;
+    background: linear-gradient(105deg, #2864f5, #00b8c8 48%, #ed00a4);
+}
+
+#navbarMenu {
+    background: linear-gradient(105deg, #2864f5, #00b8c8 48%, #ed00a4);
+}
+
+#navbarMenu .container {
+    gap: 4em;
+    font-size: Large;
+    font-family: var(--font-sport);
+}
+
+#header {
+  position: fixed;
+  inset: 12px 0 auto;
+  z-index: 1030;
+}
+
+.games-button {
+    background: #fff;
+    color: #2858a5;
+    font-size: 1rem;
+    font-weight: 700;
+    font-family: var(--font-sport);
+}
+
+.games-button:hover {
+    background: #f4f7ff;
+    color: #2858a5;
+}
+
+.games-icon {
+    position: relative;
+    display: inline-block;
+    flex: 0 0 16px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #2864e8;
+}
+
+.games-icon::after {
+    content: "";
+    position: absolute;
+    inset: -4px;
+    border: 2px solid #75a5ff;
+    border-radius: inherit;
+    animation: live-pulse 1.5s ease-out infinite;
+}
+
+@keyframes live-pulse {
+    0% {
+        transform: scale(0.5);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: scale(1.5);
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .games-icon::after {
+        animation: none;
+    }
+}
+
+.club-logo img {
+    display: block;
+    width: 40px;
+    height: 36px;
+    object-fit: contain;
+}
+
+.menu-button,
+.menu-button:hover,
+.menu-button:focus {
+    box-shadow: none;
+}
+
