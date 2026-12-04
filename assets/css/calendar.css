@@ -1,0 +1,11 @@
+* {
+  margin: 0;               
+  padding: 0;              
+  box-sizing: border-box;  
+}
+.pagina {
+  max-width: 1440px;   /* nunca fica mais larga do que 1440px */
+  margin: 0 auto;      /* "auto" nos lados = fica centrada no ecrã */
+  padding: 0 96px;     /* espaço de 96px à esquerda e à direita */
+  padding-bottom: 60px; /* espaço na parte de baixo da página */
+}
