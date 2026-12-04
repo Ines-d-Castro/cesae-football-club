@@ -5,6 +5,6 @@
 }
 
 body {
-    color: whitesmoke;
-    font-family: Arial, sans-serif;
+    color: #100A25;
+    font-family: var(--font-sport);
 }
