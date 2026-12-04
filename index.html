@@ -25,7 +25,7 @@
 
     <!-- CSS Home -->
     <link rel="stylesheet" href="assets/css/home.css" />
-   
+
     <!-- CSS Header -->
     <link rel="stylesheet" href="assets/css/header.css" />
 
@@ -33,12 +33,118 @@
     <link rel="stylesheet" href="assets/css/footer.css" />
   </head>
   <body>
-      <!-- HEADER -->
+    <!-- HEADER -->
     <div id="header"></div>
 
     <!-- CONTEÚDO PRINCIPAL -->
-    <section class="hero">
-      <!-- Conteúdo da hero -->
+    <section class="hero"></section>
+
+    <section class="cards-calender w-100">
+      <div class="title-section">
+        <span class="text-primary fw-bold">DENTRO DAS QUATRO LINHAS</span>
+        <h2 class="text-dark fw-bold">CALENDÁRIO DE JOGOS</h2>
+      </div>
+      <div id="cards-container" class="cards-container"></div>
+      <div class="w-100 d-flex justify-content-center align-items-center mt-5">
+        <a
+          href="/pages/calendar.html"
+          class="button-cards-calender align-items-center justify-content-center fw-bold px-5 py-2 bg-dark rounded-5 cursor-pointer text-decoration-none"
+          >Calendario</a
+        >
+      </div>
+    </section>
+
+    <section class="membership">
+      <div
+        class="membership-banner rounded-5 text-end d-flex flex-column justify-content-center align-items-end px-5">
+        <h1>TORNE-SE UM MEMBRO PREMIUM DA CFC</h1>
+        <p class="fw-bold">
+          Desfrute de descontos, acesso prioritário a ingressos e muito mais
+        </p>
+        <a
+          href="/pages/membership.html"
+          class="text-decoration-none text-white py-2 px-4 rounded-5 fw-bold"
+          >QUERO SER MEMBRO <span aria-hidden="true">↗</span></a
+        >
+      </div>
+    </section>
+
+    <section class="store-section d-flex flex-column justify-content-center align-items-center">
+      <h1 class="text-dark">LOJA OFICIAL CESAE FC</h1>
+
+      <div class="store-cards m-5 d-flex gap-5">
+        <div class="card-store" style="width: 25rem; height: 35rem;">
+          <img src="/assets/img/equipamentos.webp" class="card-img-top" alt="..." />
+          <div class="card-body d-flex flex-column mt-4 p-3">
+            <h5 class="card-title text-dark mb-2">EQUIPAMENTOS</h5>
+            <p class="card-text text-dark">
+            Veste as nossas cores. Descobre os equipamentos do CESAE FC e leva o emblema ao peito.
+          </p>
+          <a href="#" class="card-link mt-auto text-decoration-none text-dark fw-bold">VISITAR A LOJA OFICIAL <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+        <div class="card-store" style="width: 25rem; height: 35rem;">
+          <img src="/assets/img/acessorios.webp" class="card-img-top" alt="Acessórios oficiais do CESAE FC" />
+          <div class="card-body d-flex flex-column mt-4 p-3">
+            <h5 class="card-title text-dark  mb-2">ACESSÓRIOS</h5>
+            <p class="card-text text-dark">
+            Veste as nossas cores. Descobre os equipamentos do CESAE FC e leva o emblema ao peito.
+          </p>
+          <a href="#" class="card-link mt-auto text-decoration-none text-dark fw-bold">VISITAR A LOJA OFICIAL <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+        <div class="card-store" style="width: 25rem; height: 35rem;">
+          <img src="/assets/img/presentes.webp" class="card-img-top" alt="Presentes oficiais do CESAE FC" />
+          <div class="card-body d-flex flex-column mt-4 p-3">
+            <h5 class="card-title text-dark  mb-2">PRESENTES</h5>
+            <p class="card-text text-dark">
+            Veste as nossas cores. Descobre os equipamentos do CESAE FC e leva o emblema ao peito.
+          </p>
+          <a href="#" class="card-link mt-auto text-decoration-none text-dark fw-bold">VISITAR A LOJA OFICIAL <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+    </section>
+
+    <section class="stadium-section">
+      <div class="stadium-banner text-end d-flex flex-column justify-content-center align-items-end px-5">
+        <h1>O FUTURO DA NOSSA CASA</h1>
+        <p class="fw-bold">Estamos a construir o próximo capítulo do CESAE FC.</p>
+        <a href="/pages/history.html" class="text-decoration-none text-white py-2 px-4 rounded-5 fw-bold">CONHECE A NOSSA HISTÓRIA <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="contact-section container-fluid py-5 px-4 px-lg-5">
+      <div class="row justify-content-between g-5">
+        <div class="col-lg-4 contact-intro">
+          <span class="contact-eyebrow">ESTAMOS AQUI PARA TI</span>
+          <h2>Fala connosco.</h2>
+          <p>Tens alguma questão ou sugestão?<br />Envia-nos uma mensagem.</p>
+          <small>Os teus dados serão usados apenas para responder<br class="d-none d-lg-inline" /> ao teu pedido.</small>
+        </div>
+        <div class="col-lg-7">
+          <form>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="contact-name" class="form-label">Nome</label>
+                <input id="contact-name" name="name" type="text" class="form-control" placeholder="O teu nome" minlength="2" maxlength="80" autocomplete="name" required />
+              </div>
+              <div class="col-md-6">
+                <label for="contact-email" class="form-label">Email</label>
+                <input id="contact-email" name="email" type="email" class="form-control" placeholder="O teu email" maxlength="254" autocomplete="email" required />
+              </div>
+              <div class="col-12">
+                <label for="contact-message" class="form-label">Mensagem</label>
+                <textarea id="contact-message" name="message" class="form-control" rows="2" placeholder="Como podemos ajudar?" minlength="10" maxlength="1000" required></textarea>
+              </div>
+              <div class="col-12 d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-3 pt-1">
+                <small class="text-muted">Preenche todos os campos.</small>
+                <button type="submit" class="btn contact-submit">ENVIAR MENSAGEM <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
     </section>
 
     <!-- FOOTER -->
@@ -48,6 +154,7 @@
       integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
       crossorigin="anonymous"></script>
 
-      <script src="assets/js/main.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/cards.js"></script>
   </body>
 </html>
