@@ -1,3 +1,4 @@
+// Função que carrega um componente HTML.
 async function loadComponent(selector, file) {
     const element = document.querySelector(selector);
 
@@ -16,6 +17,7 @@ async function loadComponent(selector, file) {
     }
 }
 
+// Função que carrega o cabeçalho e o rodapé da página.
 document.addEventListener("DOMContentLoaded", async () => {
     await loadComponent("#header", "/components/header.html")
     await loadComponent("#footer", "/components/footer.html")

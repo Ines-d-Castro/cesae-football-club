@@ -1,4 +1,14 @@
 ﻿/* Hero principal */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 .hero {
   height: 100vh;
   background:
@@ -6,28 +16,22 @@
     url("../img/estadio-cesae.webp") center / cover no-repeat;
 }
 
-/* Cards de jogos */
+
+/* Section do calendario de jogos */
 .cards-calender {
-  padding: 28px 24px 56px;
-  overflow-x: auto;
-}
-
-.button-cards-calender {
-  font-size: medium;
-  color: #8CDAE4
-}
-
-.title-section {
-  margin-top: 4rem;
-  padding-left: 13rem;
-  margin-bottom: 2rem;
-}
-
-.title-section h2 {
-  font-size: 3rem;
   font-family: var(--font-sport);
 }
 
+.title-section {
+  padding-left: 10rem;
+}
+
+.title-section p {
+  color: #0d071b;
+}
+
+
+/* Cards dos jogos*/
 .cards-container {
   gap: 40px;
   display: flex;
@@ -36,144 +40,64 @@
   padding: 0 0 8px;
 }
 
-.match-card,
-.fixture-feature {
-  width: 400px;
-  height: 475px;
-  flex: 0 0 400px;
-  box-sizing: border-box;
-  overflow: hidden;
-  border: 1px solid #e4e1e9;
-  border-radius: 18px;
-  scroll-snap-align: start;
-}
-
-.match-card {
-  display: flex;
-  flex-direction: column;
-  background: #fff;
-  color: #25232b;
-}
-
-.match-card__header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  min-height: 147px;
-  padding: 20px 38px 17px;
-  background: #0d071b;
-  color: #fff;
-}
-
-.match-card__team {
-  display: flex;
-  min-width: 0;
-  height: 100%;
-  flex-direction: column;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  text-align: center;
-  font-size: 12px;
-  font-weight: 700;
-}
-
-.match-card__team > span:last-child {
-  max-width: 100%;
-}
-
-.match-card__team-badge,
-.match-card__cesae-logo {
-  display: grid;
+.match-card-team-logo {
   width: 52px;
   height: 62px;
+  display: grid;
   place-items: center;
   object-fit: contain;
 }
 
-
-.match-card__competition {
-  max-width: 92px;
-  padding: 0 10px;
-  color: #f8f6fa;
-  font-family: var(--font-sport, sans-serif);
-  font-size: 12px;
-  font-weight: 800;
-  line-height: 1.05;
-  text-align: center;
-  white-space: nowrap;
+.match-card,
+.next-mach {
+  width: 400px;
+  height: 475px;
+  flex: 0 0 400px;
+  overflow: hidden;
+  border-radius: 18px;
+  box-sizing: border-box;
+  scroll-snap-align: start;
+  border: 1px solid #e4e1e9;
 }
 
-.match-card__competition-logo {
-  height: 28px;
-  object-fit: cover;
+.match-card {
+  color: #25232b;
 }
 
-.match-card__body {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  align-items: flex-start;
-  padding: 22px 20px 20px;
+.match-card-header {
+  min-height: 147px;
+  padding: 20px 38px 17px;
+  background: #0d071b;
 }
 
-.match-card__body h2 {
-  margin: 0 0 17px;
-  font-size: 15px;
-  font-weight: 700;
-}
-
-.match-card__competition-name,
-.match-card__venue {
+.match-card-competition-name,
+.match-card-venue {
   margin: 0 0 9px;
   font-size: 14px;
 }
 
-.match-card__venue {
+.match-card-venue {
   color: #77737d;
 }
 
-.match-card__link,
-.fixture-feature a {
-  margin-top: auto;
-  color: #1764ed;
-  font-size: 14px;
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
 
-.fixture-feature {
-  display: flex;
+/*Card de próximos jogos*/
+.next-mach {
   min-height: 375px;
-  flex-direction: column;
-  align-items: flex-start;
+  background-size: cover;
   padding: 21px 20px 23px;
   background-color: #251039;
-  background-image: linear-gradient(180deg, rgba(13, 7, 27, .15) 0%, rgba(13, 7, 27, .22) 35%, rgba(13, 7, 27, .88) 100%), var(--fixture-image);
-  background-position: center;
-  background-size: cover;
   background-repeat: no-repeat;
-  color: #fff;
-}
-
-.fixture-feature h2 {
-  margin: 0;
   font-family: var(--font-sport, sans-serif);
-  font-size: clamp(27px, 3vw, 35px);
-  font-weight: 900;
-  line-height: 1;
-  text-transform: uppercase;
+  background-image: 
+  linear-gradient(180deg, rgba(13, 7, 27, .15) 0%, rgba(13, 7, 27, .22) 35%, rgba(13, 7, 27, .88) 100%), 
+  url("/assets/img/jogador-cesae-next-match.webp");
 }
 
-.fixture-feature a {
-  color: #fff;
-}
-
+/*CSS Membership Section*/
 .membership {
-  padding-left: 10rem;
-  padding-right: 10rem;
+  padding-left: 11.5rem;
+  padding-right: 11.5rem;
   margin-bottom: 5rem;
 }
 
@@ -198,72 +122,53 @@
   background: linear-gradient(105deg, #2864f5, #00b8c8 48%, #ed00a4);
 }
 
-.stadium-section {
-  margin-bottom: 5rem;
+
+/*CSS Loja Oficial Section*/
+.store-section h1,
+.store-section .card-title {
+  font-family: var(--font-sport);
 }
 
+.store-card-item {
+  flex: 1 1 18rem;
+  max-width: 27rem;
+}
+
+
+/* Banner do estádio */
 .stadium-banner {
-  height: 100vh;
   background:
-    linear-gradient(rgba(10, 8, 30, 0.25), rgba(10, 8, 30, 0.65)),
+    linear-gradient(90deg, rgba(10, 8, 30, 0.8) 0%, rgba(10, 8, 30, 0.5) 45%, rgba(10, 8, 30, 0.05) 100%),
     url("../img/estadio-contrucao.webp") center / cover no-repeat;
 }
 
 .stadium-banner h1 {
   width: 35rem;
-  font-size: 4rem;
+  font-size: 6rem;
   font-family: var(--font-sport);
 }
 
 .stadium-banner p {
-  width: 20rem;
+  width: 35rem;
 }
 
 .stadium-banner a {
   background: linear-gradient(105deg, #2864f5, #00b8c8 48%, #ed00a4);
 }
 
-.contact-section {
-  color: #302d38;
-  padding-top: 5rem !important;
-  padding-bottom: 5rem !important;
+.stadium-banner a {
+  background: linear-gradient(105deg, #2864f5, #00b8c8 48%, #ed00a4);
 }
 
-.contact-eyebrow {
-  color: #1764ed;
-  font-size: .65rem;
-  font-weight: 700;
+
+/* Cor personalizada do foco do formulário */
+.contact-intro {
+  flex: 0 0 32%;
 }
 
-.contact-intro h2 {
-  margin: .5rem 0;
-  font-size: 2rem;
-  font-weight: 700;
-}
-
-.contact-intro p,
-.contact-intro small {
-  color: #77737d;
-}
-
-.contact-intro p {
-  margin-bottom: 1.5rem;
-}
-
-.contact-intro small {
-  font-size: .75rem;
-}
-
-.contact-section .form-label {
-  margin-bottom: .35rem;
-  font-size: .75rem;
-  font-weight: 700;
-}
-
-.contact-section .form-control {
-  border-color: #dedbe3;
-  border-radius: .5rem;
-  font-size: .8rem;
+.contact-form {
+  flex: 1 1 0;
+  min-width: 0;
 }
 
 .contact-section .form-control:focus {
@@ -273,48 +178,16 @@
 
 .contact-submit {
   min-width: 10rem;
-  border: 0;
-  border-radius: .5rem;
   background: #cf007a;
-  color: #fff;
-  font-size: .7rem;
-  font-weight: 700;
+  border-color: #cf007a;
 }
 
 .contact-submit:hover {
   background: #a90063;
-  color: #fff;
-}
-
-.card-store{
-  display: flex;
-  flex-direction: column;
-  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
-  border-radius: 0px 0px 10px 10px;
-}
-
-.card-store .card-body {
-  flex: 1;
-}
-
-.card-body h5, .store-section h1{
-  font-family: var(--font-sport);
-}
-
-.card-store img {
-  border-radius: 10px 10px 0px 0px;
+  border-color: #a90063;
 }
 
 @media (max-width: 640px) {
-  .stadium-section {
-    padding: 0 16px;
-  }
-
-  .stadium-banner {
-    height: 60vh;
-    padding: 24px !important;
-  }
-
   .stadium-banner h1 {
     width: 100%;
     font-size: 2rem;
@@ -334,8 +207,16 @@
   }
 
   .match-card,
-  .fixture-feature {
+  .next-mach {
     min-height: 350px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .contact-intro,
+  .contact-form {
+    flex-basis: auto;
+    width: 100%;
   }
 }
 
