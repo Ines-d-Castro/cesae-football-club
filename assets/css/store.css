@@ -1,10 +1,12 @@
+/* ESTRUTURA DA PAGINA */
 .store-page {
-  padding-top: 12rem;
+  padding-top: 8rem;
   padding-bottom: 5rem;
   color: #100a25;
   font-family: Arial, sans-serif;
 }
 
+/* TIPOGRAFIA DOS TITULOS */
 .store-page-title,
 .store-hero-title,
 .store-section-title,
@@ -18,9 +20,10 @@
   line-height: 1;
 }
 
+/* DESTAQUE PRINCIPAL DA LOJA */
 .store-hero {
   min-height: 34rem;
-  background: #0d071b;
+  background: #0c071f;
 }
 
 .store-hero-copy {
@@ -49,6 +52,7 @@
   background: linear-gradient(105deg, #2864f5, #00b8c8 48%, #ed00a4);
 }
 
+/* CATEGORIAS DA LOJA */
 .store-section-title,
 .store-category-title {
   color: #100a25;
@@ -64,6 +68,7 @@
   background: linear-gradient(105deg, #2864f5, #00b8c8 48%, #ed00a4);
 }
 
+/* LISTA E CARTOES DE PRODUTOS */
 .store-product-list {
   align-items: stretch;
 }
@@ -74,17 +79,28 @@
 }
 
 .store-product-card {
-  border-color: #e4e1e9 !important;
+  border-color: #e4e1e9;
 }
 
 .store-product-title {
   color: #100a25;
 }
 
+/* BOTAO DOS CARTOES */
+.store-product-action {
+  --bs-btn-bg: #0c071f;
+  --bs-btn-border-color: #0c071f;
+  --bs-btn-hover-bg: #1a1233;
+  --bs-btn-hover-border-color: #1a1233;
+  --bs-btn-active-bg: #1a1233;
+  --bs-btn-active-border-color: #1a1233;
+}
+
 .store-product-details {
   color: #302d38;
 }
 
+/* AJUSTES RESPONSIVOS */
 @media (max-width: 991.98px) {
   .store-page {
     padding-top: 9rem;

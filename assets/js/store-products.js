@@ -1,4 +1,4 @@
-// Dados das categorias e dos produtos da loja.
+// DADOS DAS CATEGORIAS E DOS PRODUTOS
 const storeCategories = [
   {
     id: "equipamentos",
@@ -8,8 +8,8 @@ const storeCategories = [
     action: "Ver produto",
     products: [
       {
-        image: "/assets/img/equipamentos.webp",
-        imageAlt: "Imagem de referência dos equipamentos oficiais do CESAE FC",
+        image: "/assets/img/store-images/camisola-principal.webp",
+        imageAlt: "Camisola principal roxa do CESAE FC, com faixas diagonais em azul, ciano e magenta.",
         label: "Equipamento principal",
         title: "Camisola principal 2025/26",
         description: "Roxo profundo com faixas diagonais em azul, ciano e magenta.",
@@ -18,8 +18,8 @@ const storeCategories = [
         price: "69,90 €",
       },
       {
-        image: "/assets/img/equipamentos.webp",
-        imageAlt: "Imagem de referência dos equipamentos oficiais do CESAE FC",
+        image: "/assets/img/store-images/camisola-alternativa.webp",
+        imageAlt: "Camisola branca do CESAE FC, com gola roxa, emblema no peito e detalhes coloridos.",
         label: "Equipamento alternativo",
         title: "Camisola alternativa 2025/26",
         description: "Base branca, gola roxa e apontamentos nas cores do clube.",
@@ -28,8 +28,8 @@ const storeCategories = [
         price: "64,90 €",
       },
       {
-        image: "/assets/img/equipamentos.webp",
-        imageAlt: "Imagem de referência dos equipamentos oficiais do CESAE FC",
+        image: "/assets/img/store-images/casaco-treino.webp",
+        imageAlt: "Casaco de treino roxo do CESAE FC, com fecho frontal, emblema no peito e detalhes ciano.",
         label: "Treino e viagem",
         title: "Casaco de treino CFC",
         description: "Camada extra para os dias de treino e as viagens com a equipa.",
@@ -47,8 +47,8 @@ const storeCategories = [
     action: "Ver produto",
     products: [
       {
-        image: "/assets/img/acessorios.webp",
-        imageAlt: "Imagem de referência dos acessórios oficiais do CESAE FC",
+        image: "/assets/img/store-images/cachecol.webp",
+        imageAlt: "Cachecol roxo do CESAE FC, com o nome do clube, faixas ciano e magenta e franjas brancas.",
         label: "Bancada",
         title: "Cachecol de adepto",
         description: "Roxo, ciano e magenta para levantar bem alto nas bancadas.",
@@ -57,8 +57,8 @@ const storeCategories = [
         price: "19,90 €",
       },
       {
-        image: "/assets/img/acessorios.webp",
-        imageAlt: "Imagem de referência dos acessórios oficiais do CESAE FC",
+        image: "/assets/img/store-images/bone.webp",
+        imageAlt: "Boné roxo do CESAE FC com emblema bordado na frente e pala curva.",
         label: "Dia a dia",
         title: "Boné Heritage CFC",
         description: "O toque de clube que completa o teu look, dentro e fora do estádio.",
@@ -67,8 +67,8 @@ const storeCategories = [
         price: "17,90 €",
       },
       {
-        image: "/assets/img/acessorios.webp",
-        imageAlt: "Imagem de referência dos acessórios oficiais do CESAE FC",
+        image: "/assets/img/store-images/garrafa.webp",
+        imageAlt: "Garrafa térmica roxa do CESAE FC com tampa de pega e emblema colorido.",
         label: "Treino e rotina",
         title: "Garrafa térmica CFC",
         description: "Uma garrafa reutilizável para te acompanhar em cada jornada.",
@@ -86,8 +86,8 @@ const storeCategories = [
     action: "Solicitar",
     products: [
       {
-        image: "/assets/img/presentes.webp",
-        imageAlt: "Imagem de referência dos presentes oficiais do CESAE FC",
+        image: "/assets/img/store-images/caixa-surpresa.webp",
+        imageAlt: "Caixa de oferta roxa aberta com caneca, cachecol e porta-chaves do CESAE FC.",
         label: "Conjunto de oferta",
         title: "Caixa de oferta Adepto",
         description: "Três essenciais reunidos numa caixa pronta a surpreender.",
@@ -96,8 +96,8 @@ const storeCategories = [
         price: "39,90 €",
       },
       {
-        image: "/assets/img/presentes.webp",
-        imageAlt: "Imagem de referência dos presentes oficiais do CESAE FC",
+        image: "/assets/img/store-images/caneca.webp",
+        imageAlt: "Caneca roxa do CESAE FC com interior branco, asa lateral e emblema colorido.",
         label: "Casa e escritório",
         title: "Caneca Orgulho CFC",
         description: "Começa o dia com o emblema ao lado e a paixão bem presente.",
@@ -106,8 +106,8 @@ const storeCategories = [
         price: "12,90 €",
       },
       {
-        image: "/assets/img/presentes.webp",
-        imageAlt: "Imagem de referência dos presentes oficiais do CESAE FC",
+        image: "/assets/img/store-images/mini-bola.webp",
+        imageAlt: "Mini bola roxa do CESAE FC com painéis em ciano e magenta e emblema do clube.",
         label: "Para pequenos e grandes",
         title: "Mini bola CFC",
         description: "Uma recordação para colecionar ou oferecer ao próximo craque.",
@@ -119,7 +119,7 @@ const storeCategories = [
   },
 ];
 
-// Função que cria um card de produto.
+// FUNÇÃO QUE CRIA OS CARTÕES DE PRODUTO
 function renderStoreProduct(product, category) {
   return `
     <div class="store-product-item">
@@ -134,7 +134,7 @@ function renderStoreProduct(product, category) {
           <p class="store-product-details small mb-2">${product.details}</p>
           <p class="text-secondary small mb-4">${product.size}</p>
           <p class="h3 fw-bold mb-3">${product.price}</p>
-          <a href="/#contactos" class="btn btn-dark rounded-pill w-100 text-uppercase fw-bold py-2">
+          <a href="/#contactos" class="btn btn-dark store-product-action rounded-pill w-100 text-uppercase fw-bold py-2">
             ${category.action} <span aria-hidden="true">↗</span>
           </a>
         </div>
@@ -143,7 +143,7 @@ function renderStoreProduct(product, category) {
   `;
 }
 
-// Função que cria uma secção de produtos.
+// FUNÇÃO QUE CRIA AS SECÇÕES DE CATEGORIA
 function renderStoreCategory(category) {
   const productCount = String(category.products.length).padStart(2, "0");
 
@@ -165,7 +165,7 @@ function renderStoreCategory(category) {
   `;
 }
 
-// Apresenta as categorias quando o elemento existe.
+// RENDEZISAR AS CATEGORIAS DA LOJA
 const storeCategoriesContainer = document.querySelector("#store-categories");
 
 if (storeCategoriesContainer) {
