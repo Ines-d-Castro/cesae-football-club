@@ -2,21 +2,21 @@
 const storeCards = [
   {
     title: "EQUIPAMENTOS",
-    image: "/assets/img/equipamentos.webp",
+    image: "/assets/img/store-images/equipamentos.webp",
     imageAlt: "Equipamentos oficiais do CESAE FC",
     description: "Veste as nossas cores e leva o emblema do CESAE FC ao peito.",
     link: "/pages/store.html",
   },
   {
     title: "ACESSÓRIOS",
-    image: "/assets/img/acessorios.webp",
+    image: "/assets/img/store-images/acessorios.webp",
     imageAlt: "Acessórios oficiais do CESAE FC",
     description: "O clube contigo, todos os dias. Explora os acessórios que mostram a tua paixão pelo CESAE FC.",
     link: "/pages/store.html",
   },
   {
     title: "PRESENTES",
-    image: "/assets/img/presentes.webp",
+    image: "/assets/img/store-images/presentes.webp",
     imageAlt: "Presentes oficiais do CESAE FC",
     description: "Surpreende quem partilha a mesma paixão. Encontra o presente ideal para um verdadeiro adepto.",
     link: "/pages/store.html",
