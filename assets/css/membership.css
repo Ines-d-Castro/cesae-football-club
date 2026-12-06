@@ -1,0 +1,122 @@
+/* ESTILOS GERAIS DA PAGINA */
+.membership-page {
+  padding-top: 8rem;
+  padding-bottom: 5rem;
+  font-family: Arial, sans-serif;
+}
+
+.membership-page-title,
+.membership-section-title,
+.membership-benefit-title {
+  font-family: var(--font-sport);
+}
+
+.membership-section-title {
+  font-size: 3.5rem;
+}
+
+.membership-page-title {
+  font-size: clamp(2.75rem, 6vw, 4.5rem);
+  line-height: 1;
+}
+
+/* BOTAO DO FORMULARIO */
+.membership-submit {
+  background: linear-gradient(105deg, #2864f5, #00b8c8 48%, #ed00a4);
+}
+
+/* BENEFICIOS DE MEMBRO */
+.membership-benefit {
+  flex: 1 1 16rem;
+  min-width: 0;
+}
+
+.membership-benefit-number {
+  color: #2864f5;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.membership-benefit-title {
+  font-size: 2rem;
+}
+
+/* FORMULARIO DE ADESAO */
+.membership-request {
+  background: #f7f5fa;
+}
+
+.membership-request-copy {
+  flex: 0 0 40%;
+}
+
+.membership-form {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.membership-faq article {
+  max-width: 58rem;
+}
+
+/* AJUSTES RESPONSIVOS DA PAGINA */
+@media (max-width: 991.98px) {
+  .membership-page {
+    padding-top: 9rem;
+  }
+
+  .membership-request-copy,
+  .membership-form {
+    flex-basis: auto;
+    width: 100%;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .membership-page {
+    padding-bottom: 3rem;
+  }
+}
+
+
+/* CARROSSEL DE PLANOS */
+#carouselExampleIndicators .carousel-item img {
+  height: 36rem;
+  object-position: center top;
+}
+
+
+#carouselExampleIndicators .membership-plan-caption {
+  right: auto;
+  left: 11.3%;
+  width: min(34rem, 75vw);
+}
+
+@media (max-width: 767.98px) {
+  #carouselExampleIndicators .membership-plan-caption {
+    left: 8%;
+    width: 84%;
+  }
+}
+
+
+/* FILTROS DE COR DAS IMAGENS */
+#carouselExampleIndicators .carousel-item:nth-child(2) img {
+  filter: brightness(.34) saturate(.82);
+}
+
+
+#carouselExampleIndicators .carousel-item:nth-child(2)::before,
+#carouselExampleIndicators .carousel-item:nth-child(3)::before {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background: rgba(36, 0, 76, .3);
+  content: "";
+  pointer-events: none;
+}
+
+
+#carouselExampleIndicators .carousel-item:nth-child(3) img {
+  filter: brightness(.48) grayscale(.4) saturate(.82);
+}
