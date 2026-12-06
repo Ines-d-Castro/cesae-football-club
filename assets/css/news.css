@@ -10,6 +10,7 @@ body {
 
 .noticia-intro{
   font-size: 16px;
+  margin-bottom: 40px;
 }
 
 .noticia-destaque > .container > h1 {
