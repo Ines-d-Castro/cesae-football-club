@@ -1,11 +1,81 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Descobre os equipamentos, acessórios e presentes oficiais do CESAE FC." />
+    <title>Loja Oficial | CESAE FC</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous" />
+    <link rel="stylesheet" href="../assets/css/global.css" />
+    <link rel="stylesheet" href="../assets/css/store.css" />
+    <link rel="stylesheet" href="../assets/css/header.css" />
+    <link rel="stylesheet" href="../assets/css/footer.css" />
+  </head>
+  <body id="top">
+    <!-- HEADER -->
+    <div id="header"></div>
+
+    <!-- CONTEUDO PRINCIPAL DA LOJA -->
+    <main class="store-page container-xxl px-4 px-lg-5">
+      <!-- NAVEGACAO -->
+      <nav aria-label="Breadcrumb" class="mb-4">
+        <ol class="breadcrumb small mb-0">
+          <li class="breadcrumb-item"><a href="/" class="text-decoration-none text-secondary fw-bold">Início</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Loja</li>
+        </ol>
+      </nav>
+
+      <!-- TITULO DA PAGINA -->
+      <header class="mb-4">
+        <h1 class="store-page-title display-2 fw-bold text-uppercase mb-2">Loja Oficial CESAE FC</h1>
+        <p class="lead text-secondary mb-0">As nossas cores. A tua paixão.</p>
+      </header>
+
+      <!-- DESTAQUE DA LOJA -->
+      <section class="store-hero d-flex flex-column flex-lg-row rounded-4 overflow-hidden text-white mb-5">
+        <div class="store-hero-copy d-flex flex-column align-items-start justify-content-center p-4 p-md-5">
+          <p class="small fw-bold text-info text-uppercase mb-5">Orgulho que se veste</p>
+          <h2 class="store-hero-title display-3 fw-bold text-uppercase mb-4">Leva o CESAE FC ao peito</h2>
+          <p class="store-hero-description fs-5 text-white-50 mb-5">
+            Descobre os equipamentos oficiais e entra em campo com as nossas cores.
+          </p>
+          <a href="#equipamentos" class="store-hero-link btn text-white text-uppercase fw-bold px-4 py-3 rounded-4">
+            Explorar equipamentos <span aria-hidden="true" class="ms-2">↗</span>
+          </a>
+        </div>
+        <img
+          class="store-hero-image object-fit-cover"
+          src="/assets/img/store-images/mascote-cesae.webp"
+          alt="Jogador do CESAE FC com o equipamento oficial" />
+      </section>
+
+      <!-- INTRODUCAO DAS CATEGORIAS -->
+      <section class="store-intro mb-5">
+        <h2 class="store-section-title display-6 fw-bold text-uppercase mb-2">
+          Uma paixão. Todas as formas de a viver.
+        </h2>
+        <p class="text-secondary fs-5 mb-0">
+          Explora os equipamentos, os acessórios e os presentes com as cores do CESAE FC.
+        </p>
+      </section>
+
+      <!-- CATEGORIAS E PRODUTOS GERADOS PELO JAVASCRIPT -->
+      <div id="store-categories" class="d-flex flex-column gap-5"></div>
+    </main>
+
+    <!-- FOOTER -->
+    <div id="footer"></div>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/store-products.js"></script>
+  </body>
 </html>
