@@ -14,6 +14,10 @@
 </head>
 
 <body>
+
+   <div id="header"></div>
+
+
   <main class="history-page">
     <div class="container history-heading">
       <p class="history-breadcrumb"> <a href="../index.html">INÍCIO</a> / HISTÓRIA</p>
@@ -78,8 +82,13 @@
               <div class="card">
 
 
-                <!-- colocar imagem e meter o botão -->
-                <img src="" class="card-img-top" alt="">
+                <button type="button" class="foto-modal-trigger" data-bs-toggle="modal" data-bs-target="#fotoModal"
+                  data-foto-src="../assets\img\Presidente_2005.jpeg" data-foto-alt="Presidente do CESAE FC, Raimundo, a celebrar a subida à Primeira Divisão"
+                  aria-label="Ampliar fotografia do presidente">
+                  <img src="../assets\img\Presidente_2005.jpeg" class="card-img-top"
+                    alt="Presidente do CESAE FC, Raimundo, a celebrar a subida à Primeira Divisão">
+                </button>
+
                 <div class="card-body p-4">
                   <h4 class="fw-bold mb-4">A Subida e o Início de uma Nova Era</h4>
                   <p class="timeline-year mb-4">2005</p>
@@ -100,8 +109,13 @@
               <div class="card">
 
 
-                <!-- colocar imagem e meter o botão -->
-                <img src="" class="card-img-top" alt="">
+               <button type="button" class="foto-modal-trigger" data-bs-toggle="modal" data-bs-target="#fotoModal"
+                  data-foto-src="../assets\img\Panteras_2008.jpeg" data-foto-alt="Mascote do CESAE FC, a Pantera Negra"
+                  aria-label="Ampliar fotografia">
+                  <img src="../assets\img\Panteras_2008.jpeg" class="card-img-top"
+                    alt="A mascote do CESAE FC">
+                </button>
+
                 <div class="card-body p-4">
                   <h4 class="fw-bold mb-4">Panteras</h4>
                   <p class="timeline-year mb-4">2008</p>
@@ -118,8 +132,15 @@
 
             <div class="timeline-2 right-2">
               <div class="card">
-                <!-- colocar imagem e meter o botão -->
-                <img src="" class="card-img-top" alt="">
+
+                
+               <button type="button" class="foto-modal-trigger" data-bs-toggle="modal" data-bs-target="#fotoModal"
+                  data-foto-src="../assets\img\Nacional_2012.jpeg" data-foto-alt="Campeonato Nacional"
+                  aria-label="Ampliar fotografia do Campeonato Nacional">
+                  <img src="../assets\img\Nacional_2012.jpeg" class="card-img-top"
+                    alt="Campeonato Nacional">
+                </button>
+
                 <div class="card-body p-4">
                   <h4 class="fw-bold mb-4">O Novo Campeão Chegou</h4>
                   <p class="timeline-year mb-4">2012</p>
@@ -138,8 +159,14 @@
 
             <div class="timeline-2 left-2">
               <div class="card">
-                <!-- colocar imagem e meter o botão -->
-                <img src="" class="card-img-top" alt="">
+
+                <button type="button" class="foto-modal-trigger" data-bs-toggle="modal" data-bs-target="#fotoModal"
+                  data-foto-src="../assets\img\Europa_2021.jpeg" data-foto-alt="Taça Europeia"
+                  aria-label="Ampliar fotografia da Taça Europeia">
+                  <img src="../assets\img\Europa_2021.jpeg" class="card-img-top"
+                    alt="Taça Europeia">
+                </button>
+
                 <div class="card-body p-4">
                   <h4 class="fw-bold mb-4">Guerreiros Europeus</h4>
                   <p class="timeline-year mb-4">2021</p>
@@ -224,7 +251,7 @@
 <div id="footer"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
-<script src="../assets/js/header.js"></script>
+<script src="../assets/js/main.js"></script>
 
 <script>
   const fotoModal = document.getElementById("fotoModal");
