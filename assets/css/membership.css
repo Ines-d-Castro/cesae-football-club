@@ -2,13 +2,6 @@
 .membership-page {
   padding-top: 8rem;
   padding-bottom: 5rem;
-  font-family: Arial, sans-serif;
-}
-
-.membership-page-title,
-.membership-section-title,
-.membership-benefit-title {
-  font-family: var(--font-sport);
 }
 
 .membership-section-title {

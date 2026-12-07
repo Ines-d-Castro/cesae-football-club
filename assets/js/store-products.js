@@ -8,7 +8,7 @@ const storeCategories = [
     action: "Ver produto",
     products: [
       {
-        image: "/assets/img/store-images/camisola-principal.webp",
+        image: `${BASE_PATH}/assets/img/store-images/camisola-principal.webp`,
         imageAlt: "Camisola principal roxa do CESAE FC, com faixas diagonais em azul, ciano e magenta.",
         label: "Equipamento principal",
         title: "Camisola principal 2025/26",
@@ -18,7 +18,7 @@ const storeCategories = [
         price: "69,90 €",
       },
       {
-        image: "/assets/img/store-images/camisola-alternativa.webp",
+        image: `${BASE_PATH}/assets/img/store-images/camisola-alternativa.webp`,
         imageAlt: "Camisola branca do CESAE FC, com gola roxa, emblema no peito e detalhes coloridos.",
         label: "Equipamento alternativo",
         title: "Camisola alternativa 2025/26",
@@ -28,7 +28,7 @@ const storeCategories = [
         price: "64,90 €",
       },
       {
-        image: "/assets/img/store-images/casaco-treino.webp",
+        image: `${BASE_PATH}/assets/img/store-images/casaco-treino.webp`,
         imageAlt: "Casaco de treino roxo do CESAE FC, com fecho frontal, emblema no peito e detalhes ciano.",
         label: "Treino e viagem",
         title: "Casaco de treino CFC",
@@ -47,7 +47,7 @@ const storeCategories = [
     action: "Ver produto",
     products: [
       {
-        image: "/assets/img/store-images/cachecol.webp",
+        image: `${BASE_PATH}/assets/img/store-images/cachecol.webp`,
         imageAlt: "Cachecol roxo do CESAE FC, com o nome do clube, faixas ciano e magenta e franjas brancas.",
         label: "Bancada",
         title: "Cachecol de adepto",
@@ -57,7 +57,7 @@ const storeCategories = [
         price: "19,90 €",
       },
       {
-        image: "/assets/img/store-images/bone.webp",
+        image: `${BASE_PATH}/assets/img/store-images/bone.webp`,
         imageAlt: "Boné roxo do CESAE FC com emblema bordado na frente e pala curva.",
         label: "Dia a dia",
         title: "Boné Heritage CFC",
@@ -67,7 +67,7 @@ const storeCategories = [
         price: "17,90 €",
       },
       {
-        image: "/assets/img/store-images/garrafa.webp",
+        image: `${BASE_PATH}/assets/img/store-images/garrafa.webp`,
         imageAlt: "Garrafa térmica roxa do CESAE FC com tampa de pega e emblema colorido.",
         label: "Treino e rotina",
         title: "Garrafa térmica CFC",
@@ -86,7 +86,7 @@ const storeCategories = [
     action: "Solicitar",
     products: [
       {
-        image: "/assets/img/store-images/caixa-surpresa.webp",
+        image: `${BASE_PATH}/assets/img/store-images/caixa-surpresa.webp`,
         imageAlt: "Caixa de oferta roxa aberta com caneca, cachecol e porta-chaves do CESAE FC.",
         label: "Conjunto de oferta",
         title: "Caixa de oferta Adepto",
@@ -96,7 +96,7 @@ const storeCategories = [
         price: "39,90 €",
       },
       {
-        image: "/assets/img/store-images/caneca.webp",
+        image: `${BASE_PATH}/assets/img/store-images/caneca.webp`,
         imageAlt: "Caneca roxa do CESAE FC com interior branco, asa lateral e emblema colorido.",
         label: "Casa e escritório",
         title: "Caneca Orgulho CFC",
@@ -106,7 +106,7 @@ const storeCategories = [
         price: "12,90 €",
       },
       {
-        image: "/assets/img/store-images/mini-bola.webp",
+        image: `${BASE_PATH}/assets/img/store-images/mini-bola.webp`,
         imageAlt: "Mini bola roxa do CESAE FC com painéis em ciano e magenta e emblema do clube.",
         label: "Para pequenos e grandes",
         title: "Mini bola CFC",
@@ -134,7 +134,7 @@ function renderStoreProduct(product, category) {
           <p class="store-product-details small mb-2">${product.details}</p>
           <p class="text-secondary small mb-4">${product.size}</p>
           <p class="h3 fw-bold mb-3">${product.price}</p>
-          <a href="/#contactos" class="btn btn-dark store-product-action rounded-pill w-100 text-uppercase fw-bold py-2">
+          <a href="${BASE_PATH}/#contactos" class="btn btn-dark store-product-action rounded-pill w-100 text-uppercase fw-bold py-2">
             ${category.action} <span aria-hidden="true">↗</span>
           </a>
         </div>
