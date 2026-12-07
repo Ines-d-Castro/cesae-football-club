@@ -11,7 +11,11 @@ async function loadComponent(selector, file) {
             throw new Error(`Erro ao carregar ${file}`);
         }
 
-        element.innerHTML = await response.text();
+        const markup = await response.text();
+        element.innerHTML = markup.replace(
+            /(href|src|action|data-foto-src)=(['"])\/(?!\/)/g,
+            (_, attribute, quote) => `${attribute}=${quote}${BASE_PATH}/`,
+        );
     } catch (error) {
         console.error(error);
     }
@@ -19,6 +23,6 @@ async function loadComponent(selector, file) {
 
 // Função que carrega o cabeçalho e o rodapé da página.
 document.addEventListener("DOMContentLoaded", async () => {
-    await loadComponent("#header", "/components/header.html")
-    await loadComponent("#footer", "/components/footer.html")
+    await loadComponent("#header", `${BASE_PATH}/components/header.html`)
+    await loadComponent("#footer", `${BASE_PATH}/components/footer.html`)
 });

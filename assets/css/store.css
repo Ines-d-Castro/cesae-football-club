@@ -3,18 +3,9 @@
   padding-top: 8rem;
   padding-bottom: 5rem;
   color: #100a25;
-  font-family: Arial, sans-serif;
 }
 
 /* TIPOGRAFIA DOS TITULOS */
-.store-page-title,
-.store-hero-title,
-.store-section-title,
-.store-category-title,
-.store-product-title {
-  font-family: var(--font-sport);
-}
-
 .store-page-title {
   font-size: clamp(2.75rem, 6vw, 4.5rem);
   line-height: 1;

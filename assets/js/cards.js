@@ -7,13 +7,13 @@ const cards = [
     venue: "Baku Olympic Stadium",
     homeTeam: {
       name: "Sabah",
-      image: "/assets/img/logos/sfc-logo.webp",
+      image: `${BASE_PATH}/assets/img/logos/sfc-logo.webp`,
     },
     awayTeam: {
       name: "CESAE FC",
-      image: "/assets/img/logos/logotipo-cesae-color.webp",
+      image: `${BASE_PATH}/assets/img/logos/logotipo-cesae-color.webp`,
     },
-    competitionMark: "/assets/img/logos/champs-logo.webp",
+    competitionMark: `${BASE_PATH}/assets/img/logos/champs-logo.webp`,
     ticketUrl: "#contactos",
   },
   {
@@ -23,20 +23,20 @@ const cards = [
     venue: "ABANCA-Riazor",
     homeTeam: {
       name: "La Coruña",
-      image: "/assets/img/logos/dlc-logo.webp",
+      image: `${BASE_PATH}/assets/img/logos/dlc-logo.webp`,
     },
     awayTeam: {
       name: "CESAE FC",
-      image: "/assets/img/logos/logotipo-cesae-color.webp",
+      image: `${BASE_PATH}/assets/img/logos/logotipo-cesae-color.webp`,
     },
-    competitionMark: "/assets/img/logos/laliga-logo.webp",
+    competitionMark: `${BASE_PATH}/assets/img/logos/laliga-logo.webp`,
     ticketUrl: "#contactos",
   },
   {
     type: "next-mach",
     title: "Próximos jogos",
     imageAlt: "Jogador Cesae FC com uma bola em cima do ombro",
-    link: "pages/calendar.html",
+    link: `${BASE_PATH}/pages/calendar.html`,
   },
 ];
 
