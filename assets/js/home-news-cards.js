@@ -53,7 +53,7 @@ function renderHomeNewsCard(card) {
         </div>
         <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
           <small class="text-body-secondary fs-5">${card.footer}</small>
-          <a href="${BASE_PATH}/pages/news.html#${card}" class="text-primary fw-semibold fs-5">Ler notícia ↗</a>
+          <a href="${BASE_PATH}/pages/news.html#${card}" class="text-primary fw-semibold fs-5">Ler notícia</a>
         </div>
       </article>
     </div>
