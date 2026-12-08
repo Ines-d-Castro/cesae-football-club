@@ -10,7 +10,7 @@ const homeNews = [
     footer: "Liga Pro Mov",
   },
   {
-    image: `${BASE_PATH}/assets/img/Entrevista-Capitão.png`,
+    image: `${BASE_PATH}/assets/img/entrevista-capitao.png`,
     imageAlt: "Entrevista com o capitão da equipa",
     category: "Media",
     badge: "warning",
@@ -19,7 +19,7 @@ const homeNews = [
     footer: "Flash Interview",
   },
   {
-    image: `${BASE_PATH}/assets/img/Lesão.png`,
+    image: `${BASE_PATH}/assets/img/lesao.png`,
     imageAlt: "Notícia sobre a lesão do jogador Robson",
     category: "Equipa",
     badge: "danger",
