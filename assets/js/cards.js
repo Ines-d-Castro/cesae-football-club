@@ -83,7 +83,7 @@ function NextMacthCard({ title, imageAlt, link }) {
     <article class="next-mach d-flex flex-column align-items-start text-white">
       <p class="text-uppercase fw-bold fs-1">${title}</p>
       <span class="visually-hidden">${imageAlt}</span>
-      <a href="${link}" class = "fs-5 fw-semibold mt-auto text-white">Ver calendário <span aria-hidden="true">↗</span></a>
+      <a href="${link}" class = "fs-5 fw-semibold mt-auto text-white">Ver calendário</a>
     </article>
   `;
 }
