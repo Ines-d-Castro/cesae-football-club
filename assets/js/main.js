@@ -11,7 +11,7 @@ async function loadComponent(selector, file) {
             throw new Error(`Erro ao carregar ${file}`);
         }
 
-        const markup = await response.text();
+        const markup = (await response.text()).replaceAll("${BASE_PATH}", BASE_PATH);
 
         element.innerHTML = markup;
 
