@@ -5,7 +5,6 @@
   background: #0d071b;
   box-sizing: border-box;
   padding: 42px 3.55% 36px;
-  font-family: Arial, sans-serif;
 }
 
 .site-footer-main {
@@ -40,7 +39,6 @@
 .site-footer-identity strong {
   line-height: 1;
   font-size: 32px;
-  font-family: var(--font-sport, sans-serif);
 }
 
 .site-footer-identity small {

@@ -135,7 +135,7 @@ function renderStoreProduct(product, category) {
           <p class="text-secondary small mb-4">${product.size}</p>
           <p class="h3 fw-bold mb-3">${product.price}</p>
           <a href="${BASE_PATH}/#contactos" class="btn btn-dark store-product-action rounded-pill w-100 text-uppercase fw-bold py-2">
-            ${category.action} <span aria-hidden="true">↗</span>
+            ${category.action}
           </a>
         </div>
       </article>
