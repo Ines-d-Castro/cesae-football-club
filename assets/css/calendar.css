@@ -9,6 +9,135 @@
   padding: 0 96px;     /* espaço de 96px à esquerda e à direita */
   padding-bottom: 60px; /* espaço na parte de baixo da página */
 }
+.caminho {
+  margin-top: 155px;           
+  font-size: 12px;            
+  text-transform: uppercase; 
+  color: #555555;             
+}
+a{
+  color: inherit;
+  text-decoration: none;
+}
+h1{
+  margin-top: 16px;
+  font-size: 64px;
+}
+h2{
+  margin-top: 40px;
+  margin-bottom: 24px;
+}
+.frase{
+  font-size: 14px;
+  margin-top: 20px;
+  color: #555555;
+}
+
+.jogo{
+  display: flex;
+  height: 228px;
+  margin-bottom: 26px;
+  border: 1px solid #e6e6ec;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.equipas{
+  flex: 1;                         
+  display: flex;                
+  justify-content: space-around;   
+  align-items: center;             
+  background-color: #080520;      
+  color: #ffffff;                  
+  border-radius: 20px;
+}
+.nome {
+  font-size: 18px;
+  font-weight: bold;   
+}
+.equipa {
+  width: 33%;          
+  text-align: center;   
+}
+.lado {
+  width: 200px;               
+  display: flex;              
+  flex-direction: column;      
+  justify-content: center;    
+  align-items: center;         
+  background-color: #ffffff;   
+}
+
+.logo {
+  display: block;             /* a imagem passa a ser um bloco, para conseguir centrar com o margin*/
+  width: 96px;
+  margin: 0 auto 18px auto;   /* em cima 0, lados auto (centra), em baixo 18px */
+  object-fit: contain;        /* a imagem cabe toda na caixa sem ficar esticada */
+}
+
+.competicao {
+  width: 33%;           /* um terço da largura */
+  text-align: center;  
+}
+
+.logo-competicao {
+  display: block;        
+  width: 96px;
+  height: 56px;
+  margin: 0 auto;        
+  object-fit: contain;   
+}
+
+
+.linha {
+  width: 50px;
+  height: 3px;
+  margin: 12px auto;
+  background: linear-gradient(to right, #2563eb, #06b6d4, #8b4fb8, #ec008c);
+}
+
+
+.estado {
+  font-size: 13px;
+  font-weight: bold;
+  color: #22d3ee;  
+}
+
+.resultado {
+  padding: 10px 40px;           
+  border-radius: 50px;          
+  background-color: #dff5ea;    
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Vitória ou Empate dos clubes */
+.texto-resultado {
+  margin-top: 14px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+bilhetes {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+
+.bilhetes:hover {
+  background-color: #f4f4f8;  
+}
+
+/* Imagem do ícone do bilhete */
+.icone {
+  width: 44px;
+  margin-bottom: 10px; 
+}
+
+.seta {
+  width: 12px;
+}
 
 
 
@@ -41,62 +170,33 @@
 
 /*Fale Conosco*/
 .faleConosco {
-  display: grid;
-  grid-template-columns: 1.2fr 1fr;
-  gap: 32px;
-  align-items: start;
-  margin: 70px 0;
-  padding: 28px;
-  border-radius: 12px;
-  background: linear-gradient(110deg, #2864f5, #08b7ce 55%, #ec009c);
-  color: #fff;
+  display: flex;                    
+  justify-content: space-between;   
+  align-items: center;              
+  margin-top: 100px;
+  padding: 50px 32px;               
+  border-radius: 16px;              
+  color: #ffffff;    
+  background: linear-gradient(to right, #2563eb, #06b6d4, #8b4fb8, #ec008c);  
 }
 
 .faleConosco-texto h2 {
-  margin: 0 0 12px;
-  font-size: 30px;
-  font-weight: 800;
-  text-transform: uppercase;
+margin-top: 0;
+margin-bottom: 10px;
 }
 
 .faleConosco-texto p {
-  margin: 0;
-  font-size: 18px;
+  font-size: 14px;
+}
+.botao {
+  display: flex;                
+  align-items: center;          
+  gap: 8px;                   
+  padding: 14px 24px;
+  border-radius: 50px;          
+  background-color: white;    
+  color: #111111;               
+  font-size: 13px;
+  font-weight: bold;
 }
 
-.faleConosco-form {
-  display: grid;
-  gap: 10px;
-}
-
-.faleConosco-form input,
-.faleConosco-form button {
-  min-height: 42px;
-  border: 0;
-  border-radius: 8px;
-  padding: 10px 14px;
-  font: inherit;
-}
-
-.faleConosco-form input {
-  background: #fff;
-  color: #100a25;
-}
-
-.faleConosco-form button {
-  background: #100a25;
-  color: #fff;
-  font-size: 12px;
-  font-weight: 700;
-  text-align: left;
-  text-transform: uppercase;
-  cursor: pointer;
-}
-
-.falaConosco-form button:hover {
-  background: #241447;
-}
-
-.faleConosco-form small {
-  font-size: 12px;
-}
