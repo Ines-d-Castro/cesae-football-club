@@ -1,4 +1,4 @@
-﻿// Jogos e conteúdo apresentados na página inicial.
+// Jogos e conteúdo apresentados na página inicial.
 const cards = [
   {
     type: "match",
@@ -7,13 +7,13 @@ const cards = [
     venue: "Baku Olympic Stadium",
     homeTeam: {
       name: "Sabah",
-      image: "/assets/img/logos/sfc-logo.webp",
+      image: `${BASE_PATH}/assets/img/logos/sfc-logo.webp`,
     },
     awayTeam: {
       name: "CESAE FC",
-      image: "/assets/img/logos/logotipo-cesae-color.webp",
+      image: `${BASE_PATH}/assets/img/logos/logotipo-cesae-color.webp`,
     },
-    competitionMark: "/assets/img/logos/champs-logo.webp",
+    competitionMark: `${BASE_PATH}/assets/img/logos/champs-logo.webp`,
     ticketUrl: "#contactos",
   },
   {
@@ -23,20 +23,20 @@ const cards = [
     venue: "ABANCA-Riazor",
     homeTeam: {
       name: "La Coruña",
-      image: "/assets/img/logos/dlc-logo.webp",
+      image: `${BASE_PATH}/assets/img/logos/dlc-logo.webp`,
     },
     awayTeam: {
       name: "CESAE FC",
-      image: "/assets/img/logos/logotipo-cesae-color.webp",
+      image: `${BASE_PATH}/assets/img/logos/logotipo-cesae-color.webp`,
     },
-    competitionMark: "/assets/img/logos/laliga-logo.webp",
+    competitionMark: `${BASE_PATH}/assets/img/logos/laliga-logo.webp`,
     ticketUrl: "#contactos",
   },
   {
     type: "next-mach",
     title: "Próximos jogos",
     imageAlt: "Jogador Cesae FC com uma bola em cima do ombro",
-    link: "pages/calendar.html",
+    link: `${BASE_PATH}/pages/calendar.html`,
   },
 ];
 
@@ -61,7 +61,7 @@ function MatchCard({
   competitionMark,
 }) {
   return `
-    <article class="match-card d-flex flex-column bg-white mb-5">
+    <article class="match-card d-flex flex-column bg-white">
       <div class="match-card-header d-flex align-items-center justify-content-between gap-2 text-white">
         ${renderTeam(homeTeam)}
         <img class="match-card-competition-logo h-25 object-fit-cover" src="${competitionMark}" alt="Imagem da competição" />
@@ -71,7 +71,7 @@ function MatchCard({
         <p class="fs-4">${date}</p>
         <p class="match-card-competition-name fs-6">${competition}</p>
         <p class="match-card-venue fs-4">${venue}</p>
-        <a class="match-card-link fs-5 fw-semibold mt-auto text-primary" href="${ticketUrl}">Comprar ingresso <span aria-hidden="true">↗</span></a>
+        <a class="match-card-link fs-5 fw-semibold mt-auto text-primary" href="${ticketUrl}">Comprar ingresso</a>
       </div>
     </article>
   `;
@@ -83,7 +83,7 @@ function NextMacthCard({ title, imageAlt, link }) {
     <article class="next-mach d-flex flex-column align-items-start text-white">
       <p class="text-uppercase fw-bold fs-1">${title}</p>
       <span class="visually-hidden">${imageAlt}</span>
-      <a href="${link}" class = "fs-5 fw-semibold mt-auto text-white">Ver calendário <span aria-hidden="true">↗</span></a>
+      <a href="${link}" class = "fs-5 fw-semibold mt-auto text-white">Ver calendário</a>
     </article>
   `;
 }
@@ -102,5 +102,5 @@ const container = document.querySelector("#cards-container");
 
 // Apresentar os cards quando o elemento existe.
 if (container) {
-  container.innerHTML = cards.map(Card);
+  container.innerHTML = cards.map(Card).join("");
 }

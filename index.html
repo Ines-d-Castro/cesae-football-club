@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="PT-pt">
   <head>
     <!-- Configurações do documento -->
@@ -45,25 +45,27 @@
         <span class="text-primary fw-bold">DENTRO DAS QUATRO LINHAS</span>
         <p class="fw-bold fs-1">CALENDÁRIO DE JOGOS</p>
       </div>
-      <div id="cards-container" class="cards-container"></div>
-    </section>
+      <div class="cards-grid-wrap">
+        <div id="cards-container" class="cards-container"></div>
+      </div>
+    </section> 
 
     <!-- SECTION DOS SÓCIOS -->
     <section class="membership my-5">
       <div
-        class="membership-banner rounded-5 text-end d-flex flex-column justify-content-center align-items-end px-5 text-white">
+        class="membership-banner rounded-5 d-flex flex-column justify-content-center px-5 text-white">
         <h1>TORNE-SE UM MEMBRO PREMIUM DA CFC</h1>
         <p class="fw-bold">
           Desfrute de descontos, acesso prioritário a ingressos e muito mais
         </p>
         <a
-          href="/pages/membership.html"
+          href="pages/membership.html"
           class="text-decoration-none text-white py-2 px-4 rounded-5 fw-bold"
-          >QUERO SER MEMBRO <span aria-hidden="true">↗</span></a
+          >QUERO SER MEMBRO</a
         >
       </div>
     </section>
-
+ 
     <!-- SECTION DAS NOTÍCIAS -->
     <section class="home-news container py-5">
       <header class="text-center mb-4">
@@ -74,11 +76,11 @@
           NOTÍCIAS DO CESAE FC
         </h2>
       </header>
-      <div id="home-news-cards" class="row g-5"></div>
+      <div id="home-news-cards" class="row gx-4 gy-5"></div>
       <div class="text-center mt-4">
         <a
           class="btn btn-dark text-info fw-bold rounded-pill px-5 py-3 mt-5 fs-5"
-          href="/pages/news.html"
+          href="pages/news.html"
           >Mais notícias</a
         >
       </div>
@@ -99,7 +101,7 @@
     <!-- SECTION DA HISTÓRIA DO CFC -->
     <section class="stadium-section">
       <div
-        class="stadium-banner min-vh-100 text-start d-flex flex-column justify-content-center align-items-start px-4 px-lg-5 text-white">
+        class="stadium-banner min-vh-100 d-flex flex-column justify-content-center px-4 px-lg-5 text-white">
         <p class="text-info text-uppercase small fw-bold mb-4 fs-5">
           CESAE FC · A NOSSA HISTÓRIA
         </p>
@@ -109,9 +111,9 @@
           une os nossos membros.
         </p>
         <a
-          href="/pages/history.html"
+          href="pages/history.html"
           class="btn text-white text-uppercase fw-bold rounded-pill px-4 py-2 fs-6"
-          >CONHECER A HISTÓRIA <span aria-hidden="true">↗</span></a
+          >CONHECER A HISTÓRIA</a
         >
       </div>
     </section>
@@ -193,7 +195,7 @@
                 <button
                   type="submit"
                   class="btn contact-submit text-white fw-bold fs-6 px-4 py-2 rounded-3">
-                  ENVIAR MENSAGEM <span aria-hidden="true">→</span>
+                  ENVIAR MENSAGEM
                 </button>
               </div>
             </div>
@@ -211,6 +213,7 @@
       integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
       crossorigin="anonymous"></script>
 
+    <script src="assets/js/config.js"></script>
     <script src="assets/js/main.js"></script>
     <script src="assets/js/cards.js"></script>
     <script src="assets/js/home-news-cards.js"></script>
