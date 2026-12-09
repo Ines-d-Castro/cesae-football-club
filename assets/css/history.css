@@ -1,65 +1,74 @@
+/* Estilos gerais da página */
 body {
-  background: #fff;
-  color: #100a25;
+  background: #fff;  /* Define o fundo da página como branco */
+  color: #100a25; /* Define a cor padrão do texto */
 }
 
 /* Título e conteúdo introdutório */
 .history-heading {
-  padding-top: 60px;
-  padding-bottom: 32px;
+  padding-top: 60px; /* Cria espaço acima do título */
+  padding-bottom: 32px; /* Cria espaço abaixo do cabeçalho */
 }
 
+/* Caminho de navegação, por exemplo: Início > História */
 .history-breadcrumb {
-  margin-bottom: 28px;
-  color: #777486;
-  font-size: 12px;
+  margin-top:50px;/* Afasta o caminho de navegação do conteúdo anterior */
+  margin-bottom: 28px; /* Cria espaço antes do título */
+  color: #777486; /* Usa um tom cinzento para o distinguir */
+  font-size: 12px;  /* Mantém o texto pequeno */
 }
+
+/* Remove o sublinhado e mantém a mesma cor nos links do caminho de navegação */
 .history-breadcrumb a {
   color: #777486;
   text-decoration: none;
 }
+
+/* Aplica o mesmo estilo ao título principal e ao título final */
 .history-heading h1,
 .history-ending {
   color: #100a25;
-  font-family: var(--font-sport);
-  font-size: clamp(36px, 5vw, 58px);
-  font-weight: 800;
-  text-transform: uppercase;
+  font-family: var(--font-sport); /* Usa a fonte desportiva definida no css global */
+  font-size: clamp(36px, 5vw, 58px); /* Ajusta o tamanho ao ecrã, entre 36 e 58 px */
+  font-weight: 800; /* Apresenta o texto em negrito forte */
+  text-transform: uppercase;  /* Converte as letras para maiúsculas */
 }
 
+/* Estiliza o último parágrafo dentro do cabeçalho */
 .history-heading > p:last-child {
-  color: #777486;
+  color: #777486;  /* Usa uma cor secundária para o texto introdutório */
   font-size: 18px;
 }
 
 /* Imagem de destaque */
 .history-hero {
-  position: relative;
-  height: 420px;
-  overflow: hidden;
-  border-radius: 12px;
-  color: #fff;
+  position: relative;/* Permite posicionar a imagem e o texto dentro deste bloco */
+  height: 420px;/* Define a altura da área de destaque */
+  overflow: hidden;/* Esconde partes da imagem que ultrapassem os limites */
+  border-radius: 12px; /* Arredonda os cantos */
+  color: #fff; /* Define texto branco para contrastar com a imagem */
 }
 
 .history-hero img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center top;
+  position: absolute; /* Retira a imagem do fluxo normal da página */
+  inset: 0;  /* Encosta a imagem aos quatro lados do bloco */
+  width: 100%; /* Ocupa toda a largura disponível */
+  height: 100%; /* Ocupa toda a altura disponível */
+  object-fit: cover;  /* Preenche a área sem deformar a imagem */
+  object-position: center top; /* Dá prioridade à zona superior da imagem */
 }
 
+/* Posiciona o texto da imagem de destaque sobre a parte inferior */
 .history-hero::after {
   position: absolute;
-  inset: 0;
-  content: "";
+  inset: 0; /* Faz o gradiente cobrir toda a imagem */
+  content: ""; /* Necessário para o pseudo-elemento aparecer */
   background: linear-gradient(transparent, rgb(16 10 37 / 90%));
 }
 
 .history-hero-text {
   position: absolute;
-  z-index: 1;
+  z-index: 1; /* Coloca o texto à frente do gradiente */
   right: 32px;
   bottom: 32px;
   left: 32px;
@@ -71,10 +80,10 @@ body {
   font-size: 40px;
   font-weight: 800;
 }
-
+/* Estiliza o texto pequeno de destaque dentro da imagem */
 .history-hero-text h2 {
   font-family: var(--font-sport);
-  font-size: clamp(36px, 5vw, 58px);
+  font-size: clamp(36px, 5vw, 58px); /* Redimensiona o título conforme o ecrã */
   font-weight: 800;
   text-transform: uppercase;
 }
@@ -82,29 +91,31 @@ body {
 /* Introdução à história */
 .history-intro {
   position: relative;
-  display: grid;
-  min-height: 360px;
-  margin: 70px 0;
-  place-items: center;
+  display: grid; /* Permite centrar o texto com place-items */
+  min-height: 360px;  /* Garante uma altura mínima para o bloco */
+  margin: 70px 0; /* Cria espaço acima e abaixo */
+  place-items: center; /* Define texto branco sobre a imagem escurecida */
   overflow: hidden;
-  color: #fff;
+  color: #fff; /* Define texto branco sobre a imagem escurecida */
 }
 
+/* Imagem de fundo do bloco introdutório */
 .history-intro img {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: cover; /* Preenche o bloco sem deformar a imagem */
   object-position: center top;
-  filter: brightness(45%) grayscale(100%);
+  filter: brightness(45%) grayscale(100%); /* Escurece e converte a imagem para preto e branco */
 }
 
 .history-intro p {
-  z-index: 1;
-  width: min(520px, 85%);
+  z-index: 1; /* Mantém o texto à frente da imagem */
+  width: min(520px, 85%);/* Limita a largura, mas adapta a blocos estreitos */
   margin: 0;
   text-align: center;
+  font-size: 20px;
 }
 
 /* Fundo e espaço da timeline */
@@ -115,47 +126,49 @@ body {
 
 /* Barra sólida e continuação tracejada */
 .main-timeline-2 {
-  --timeline-x: 50%;
-  position: relative;
+  --timeline-x: 50%; /* Variável que define a posição horizontal do eixo */
+  position: relative;  /* Serve de referência para posicionar o eixo */
 }
 
+/* Regras partilhadas pela linha principal e pela continuação tracejada */
 .main-timeline-2::after,
 .main-timeline-2::before {
   position: absolute;
-  left: var(--timeline-x);
+  left: var(--timeline-x);  /* Coloca as linhas na posição definida pela variável */
   width: 3px;
-  transform: translateX(-50%);
+  transform: translateX(-50%); /* Centra a linha exatamente nessa posição */
   content: "";
 }
-
+/* Linha vertical que acompanha os cartões da cronologia */
 .main-timeline-2::after {
   top: 0;
   bottom: 0;
-  background: linear-gradient(
+  background: linear-gradient(/* Transição de cor ao longo da linha */
     180deg,
     #100a25 0%,
     #08b7ce 55%,
     #ec009c 100%
   );
 }
-
+/* Pequena continuação tracejada abaixo da linha principal */
 .main-timeline-2::before {
-  top: 100%;
+  top: 100%; /* Começa no fim da cronologia */
   height: 45px;
   background: repeating-linear-gradient(
     to bottom,
-    #ec009c 0 5px,
-    transparent 5px 10px
+    #ec009c 0 5px,   /* Cada traço colorido tem 5 px */
+    transparent 5px 10px/* O espaço transparente entre traços também tem 5 px */
   );
 }
 
-/* Contentores dos cartões e círculos */
+/* Base comum aos cartões da cronologia, que ocupam metade da largura */
 .timeline-2 {
   position: relative;
   width: 50%;
-  background-color: inherit;
+  background-color: inherit;/* Mantém o fundo da secção que contém o cartão */
 }
 
+/* Círculo que marca cada acontecimento na linha do tempo */
 .timeline-2::after {
   position: absolute;
   top: 15px;
@@ -167,48 +180,51 @@ body {
   background: linear-gradient(135deg, #100a25, #08b7ce 55%, #ec009c);
   content: "";
 }
-
+/* Coloca os cartões ímpares à esquerda do eixo */
 .left-2 {
   left: 0;
-  padding: 0 40px 20px 0;
+  padding: 0 40px 20px 0;/* Reserva espaço entre o cartão e o eixo */
 }
 
+/* Coloca os cartões pares à direita do eixo */
 .right-2 {
   left: 50%;
-  padding: 0 0 20px 40px;
+  padding: 0 0 20px 40px;/* Reserva espaço entre o eixo e o cartão */
 }
 
+/* Move o marcador dos cartões da direita para o lado do eixo */
 .right-2::after {
   left: -14px;
 }
 
-/* Cartões da timeline */
+/* Aparência dos cartões da cronologia */
 .history-timeline .card {
   overflow: hidden;
-  border: 0;
+  border: 0;/* Remove a borda padrão do cartão */
   border-radius: 12px;
   background: #f8f9fc;
   color: #100a25;
 }
-
+/* Imagens dos cartões */
 .history-timeline .card img {
-  display: block;
+  display: block;/* Evita espaços inesperados abaixo da imagem */
   width: 100%;
   height: 280px;
-  object-fit: cover;
+  object-fit: cover; /* Preenche a área sem alterar as proporções da imagem */
   object-position: center;
 }
-
+/* Título de cada cartão */
 .history-timeline .card h4 {
   color: #100a25;
   font-family: var(--font-sport);
   font-weight: 800;
 }
-
+/* Texto descritivo de cada cartão */
 .history-timeline .card p {
   color: #777486;
+  font-size: 18px;
 }
-
+/* Ano associado a cada acontecimento */
 .history-timeline .card .timeline-year {
   color: #2864f5;
   font-family: var(--font-sport);
@@ -219,19 +235,19 @@ body {
 /* Texto de continuidade */
 .history-continuation {
   max-width: 650px;
-  margin: 60px auto 0;
+  margin: 60px auto 0; /* Centra horizontalmente e cria espaço acima */
   color: #777486;
-  font-size: 17px;
-  line-height: 1.6;
+  font-size: 27px;
+  line-height: 1.6; /* Melhora a leitura ao aumentar o espaço entre linhas */
   text-align: center;
 }
 
 /* Bloco final */
 .history-cta {
   display: grid;
-  grid-template-columns: 1fr 2fr;
+  grid-template-columns: 1fr 2fr;/* Reserva uma coluna menor para a imagem */
   gap: 32px;
-  align-items: center;
+  align-items: center; /* Alinha imagem e texto verticalmente */
   margin: 70px 0;
   padding: 40px;
   border-radius: 12px;
@@ -240,15 +256,22 @@ body {
 }
 
 .history-cta img {
-  width: min(220px, 100%);
+  width: min(220px, 100%);/* Limita a imagem a 220 px sem ultrapassar o espaço */
   justify-self: center;
 }
 
+/* Títulos do bloco final e título de encerramento */
 .history-cta h2,
 .history-ending {
   font-family: var(--font-sport);
   font-weight: 800;
   text-transform: uppercase;
+  font-size:30px;
+
+}
+/* Parágrafo do bloco final */
+.history-cta p{
+  font-size: 20px;
 }
 
 .history-cta a {
@@ -262,12 +285,12 @@ body {
 }
 
 
-
+/* Espaçamento do bloco de encerramento */
 .history-ending {
   margin: 60px 0;
 }
 
-/* Zoom das imagens no modal */
+/* Botão que permite abrir uma imagem da cronologia em tamanho maior */
 .history-timeline .foto-modal-trigger {
   display: block;
   width: 100%;
@@ -275,16 +298,16 @@ body {
   overflow: hidden;
   border: 0;
   background: transparent;
-  cursor: zoom-in;
+  cursor: zoom-in;/* Indica que a imagem pode ser ampliada */
 }
-
+/* Imagem apresentada dentro do modal */
 .foto-modal-imagem {
   display: block;
   width: auto;
-  max-width: 100%;
-  max-height: 80vh;
-  margin: 0 auto;
-  object-fit: contain;
+  max-width: 100%;/* Impede que a imagem ultrapasse a largura do modal */
+  max-height: 80vh;/* Limita a altura a 80% da janela */
+  margin: 0 auto; /* Centra a imagem horizontalmente */
+  object-fit: contain;/* Mostra a imagem inteira sem a cortar */
 }
 
 /* Remove as setas dos cartões */
@@ -293,40 +316,41 @@ body {
   display: none;
 }
 
-/* Ajustes para ecrãs pequenos */
+/* Ajustes da cronologia para ecrãs com 600 px ou menos */
 @media screen and (max-width: 600px) {
   .main-timeline-2 {
-    --timeline-x: 31px;
+    --timeline-x: 31px; /* Desloca o eixo para perto da margem esquerda */
   }
 
   .timeline-2 {
     width: 100%;
-    padding-right: 25px;
-    padding-left: 70px;
+    padding-right: 25px;/* Cada cartão passa a ocupar a largura disponível */
+    padding-left: 70px; /* Reserva espaço para o eixo e os marcadores */
   }
-
+/* Alinha os marcadores dos dois lados junto ao eixo à esquerda */
   .left-2::after,
   .right-2::after {
     right: auto;
     left: 18px;
   }
-
+ /* Coloca também os cartões da direita na coluna única */
   .right-2 {
     left: 0;
   }
 }
-
+/* Ajustes para ecrãs com 700 px ou menos */
 @media (max-width: 700px) {
   .history-hero {
-    height: 300px;
+    height: 300px;  /* Reduz a altura da imagem de destaque */
+
   }
 
   .history-cta {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr; /* Empilha imagem e texto numa só coluna */
     text-align: center;
   }
 
   .history-timeline .card img {
-    height: 220px;
+    height: 220px;  /* Reduz a altura das imagens dos cartões */
   }
 }

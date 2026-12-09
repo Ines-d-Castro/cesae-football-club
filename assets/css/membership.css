@@ -1,0 +1,147 @@
+﻿/* ESTILOS GERAIS DA PAGINA */
+.membership-page {
+  padding-top: 8rem;
+  padding-bottom: 5rem;
+}
+
+.membership-section-title {
+  font-size: 3.5rem;
+}
+
+.membership-page-title {
+  font-size: clamp(2.75rem, 6vw, 4.5rem);
+  line-height: 1;
+}
+
+/* BOTAO DO FORMULARIO */
+.membership-submit {
+  background: linear-gradient(105deg, #2864f5, #00b8c8 48%, #ed00a4);
+}
+
+/* BENEFICIOS DE MEMBRO */
+.membership-benefit {
+  flex: 1 1 16rem;
+  min-width: 0;
+}
+
+.membership-benefit-number {
+  color: #2864f5;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.membership-benefit-title {
+  font-size: 2rem;
+}
+
+/* FORMULARIO DE ADESAO */
+.membership-request {
+  background: #f7f5fa;
+}
+
+.membership-request-copy {
+  flex: 0 0 40%;
+}
+
+.membership-form {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.membership-faq article {
+  max-width: 58rem;
+}
+
+/* AJUSTES RESPONSIVOS DA PAGINA */
+@media (max-width: 991.98px) {
+  .membership-page {
+    padding-top: 9rem;
+  }
+
+  .membership-request-copy,
+  .membership-form {
+    flex-basis: auto;
+    width: 100%;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .membership-page {
+    padding-bottom: 3rem;
+  }
+}
+
+
+/* CARROSSEL DE PLANOS */
+#carouselExampleIndicators .carousel-item img {
+  height: 36rem;
+  object-position: center top;
+}
+
+
+#carouselExampleIndicators .membership-plan-caption {
+  right: auto;
+  left: 11.3%;
+  width: min(34rem, 75vw);
+}
+
+@media (max-width: 767.98px) {
+  #carouselExampleIndicators .membership-plan-caption {
+    left: 8%;
+    width: 84%;
+  }
+}
+
+
+/* FILTROS DE COR DAS IMAGENS */
+#carouselExampleIndicators .carousel-item:nth-child(2) img {
+  filter: brightness(.30) saturate(.8);
+}
+
+
+#carouselExampleIndicators .carousel-item:nth-child(3) img {
+  filter: brightness(.38) grayscale(.4) saturate(.8);
+}
+
+@media (max-width: 767.98px) {
+  .membership-section-title { font-size: clamp(2.25rem, 8vw, 2.75rem); }
+  .membership-benefit-title { font-size: 1.5rem; }
+}
+@media (max-width: 767.98px) {
+  #carouselExampleIndicators .membership-plan-caption {
+    padding-bottom: 4.5rem !important;
+  }
+
+  #carouselExampleIndicators .membership-plan-caption > div:last-child {
+    width: 100%;
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+  }
+  #carouselExampleIndicators .membership-plan-caption > div:last-child .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    align-self: center;
+    min-height: 2.75rem;
+    padding: .5rem 1rem !important;
+    font-size: 1rem !important;
+    line-height: 1.25;
+  }
+}
+@media (max-width: 767.98px) {
+  .membership-submit {
+    width: auto;
+    min-height: 2.75rem;
+    align-self: center;
+    padding: .5rem 1.5rem !important;
+    font-size: 1rem !important;
+  }
+}
+@media (max-width: 767.98px) {
+  .membership-page {
+    padding-top: 6rem;
+  }
+}

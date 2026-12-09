@@ -2,16 +2,19 @@
 async function loadComponent(selector, file) {
     const element = document.querySelector(selector);
 
-    if(!element) return;
+    if (!element) return;
 
-    try{
+    try {
         const response = await fetch(file);
 
-        if(!response.ok) {
+        if (!response.ok) {
             throw new Error(`Erro ao carregar ${file}`);
         }
 
-        element.innerHTML = await response.text();
+        const markup = (await response.text()).replaceAll("${BASE_PATH}", BASE_PATH);
+
+        element.innerHTML = markup;
+
     } catch (error) {
         console.error(error);
     }
@@ -19,6 +22,6 @@ async function loadComponent(selector, file) {
 
 // Função que carrega o cabeçalho e o rodapé da página.
 document.addEventListener("DOMContentLoaded", async () => {
-    await loadComponent("#header", "/components/header.html")
-    await loadComponent("#footer", "/components/footer.html")
+    await loadComponent("#header", `${BASE_PATH}/components/header.html`)
+    await loadComponent("#footer", `${BASE_PATH}/components/footer.html`)
 });

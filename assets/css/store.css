@@ -1,20 +1,11 @@
-/* ESTRUTURA DA PAGINA */
+﻿/* ESTRUTURA DA PAGINA */
 .store-page {
   padding-top: 8rem;
   padding-bottom: 5rem;
   color: #100a25;
-  font-family: Arial, sans-serif;
 }
 
 /* TIPOGRAFIA DOS TITULOS */
-.store-page-title,
-.store-hero-title,
-.store-section-title,
-.store-category-title,
-.store-product-title {
-  font-family: var(--font-sport);
-}
-
 .store-page-title {
   font-size: clamp(2.75rem, 6vw, 4.5rem);
   line-height: 1;
@@ -36,11 +27,14 @@
 
 /* DESTAQUE PRINCIPAL DA LOJA */
 .store-hero {
+  flex-direction: row;
   min-height: 34rem;
   background: #0c071f;
 }
 
 .store-hero-copy {
+  align-items: flex-start;
+  text-align: left;
   flex: 0 0 52%;
 }
 
@@ -121,6 +115,7 @@
 
 /* AJUSTES RESPONSIVOS */
 @media (max-width: 991.98px) {
+  .store-hero { flex-direction: column; }
   .store-page {
     padding-top: 9rem;
   }
@@ -137,6 +132,12 @@
 }
 
 @media (max-width: 575.98px) {
+  .store-hero { flex-direction: column-reverse; }
+  .store-hero-copy {
+    align-items: center;
+    text-align: center;
+  }
+
   .store-page {
     padding-top: 8rem;
     padding-bottom: 3rem;
@@ -154,4 +155,10 @@
     flex-basis: 100%;
   }
 
+}
+
+@media (max-width: 575.98px) {
+  .store-page-title { font-size: clamp(2.25rem, 9vw, 2.75rem); }
+  .store-hero-title { font-size: clamp(2.25rem, 8vw, 2.75rem); }
+  .store-hero-description { font-size: 1rem !important; }
 }

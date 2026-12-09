@@ -1,7 +1,7 @@
 // Dados dos cards de notícias da página inicial.
 const homeNews = [
   {
-    image: "/assets/img/Taca-ProMov.png",
+    image: `${BASE_PATH}/assets/img/Taca-ProMov.png`,
     imageAlt: "A equipa do CESAE FC celebra a conquista da Taça Pro Mov",
     category: "Liga Pro Mov",
     badge: "success",
@@ -10,7 +10,7 @@ const homeNews = [
     footer: "Liga Pro Mov",
   },
   {
-    image: "/assets/img/Entrevista-Capitão.png",
+    image: `${BASE_PATH}/assets/img/entrevista-capitao.png`,
     imageAlt: "Entrevista com o capitão da equipa",
     category: "Media",
     badge: "warning",
@@ -19,7 +19,7 @@ const homeNews = [
     footer: "Flash Interview",
   },
   {
-    image: "/assets/img/Lesão.png",
+    image: `${BASE_PATH}/assets/img/lesao.png`,
     imageAlt: "Notícia sobre a lesão do jogador Robson",
     category: "Equipa",
     badge: "danger",
@@ -28,7 +28,7 @@ const homeNews = [
     footer: "Equipa",
   },
   {
-    image: "/assets/img/Conferencia-Imprensa.png",
+    image: `${BASE_PATH}/assets/img/Conferencia-Imprensa.png`,
     imageAlt: "Conferência de imprensa do CESAE FC",
     category: "Media",
     badge: "warning",
@@ -53,7 +53,7 @@ function renderHomeNewsCard(card) {
         </div>
         <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
           <small class="text-body-secondary fs-5">${card.footer}</small>
-          <a href="/pages/news.html#${card}" class="text-primary fw-semibold fs-5">Ler notícia ↗</a>
+          <a href="${BASE_PATH}/pages/news.html#${card}" class="text-primary fw-semibold fs-5">Ler notícia</a>
         </div>
       </article>
     </div>

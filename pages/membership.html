@@ -1,11 +1,385 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Torna-te membro do CESAE FC e faz parte da família do clube." />
+    <title>Sócio | CESAE FC</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous" />
+    <link rel="stylesheet" href="../assets/css/global.css" />
+    <link rel="stylesheet" href="../assets/css/membership.css" />
+    <link rel="stylesheet" href="../assets/css/header.css" />
+    <link rel="stylesheet" href="../assets/css/footer.css" />
+  </head>
+  <body id="top">
+    <!-- HEADER -->
+    <div id="header"></div>
+
+    <!-- SECTION PRINCIPAL -->
+    <main class="membership-page">
+      <div class="container px-4 px-lg-5">
+        <!-- NAVIGATION TEXT -->
+        <nav aria-label="Breadcrumb" class="mb-4">
+          <ol class="breadcrumb small mb-0">
+            <li class="breadcrumb-item">
+              <a
+                href="../index.html"
+                class="text-decoration-none text-secondary fw-bold"
+                >Início</a
+              >
+            </li>
+            <li class="breadcrumb-item active" aria-current="page">Membro</li>
+          </ol>
+        </nav>
+
+        <!-- HEADER MEMBERSHIP -->
+        <header class="mb-5">
+          <h1
+            class="membership-page-title display-2 fw-bold text-uppercase mb-2">
+            O teu lugar é aqui
+          </h1>
+          <p class="lead text-secondary mb-0">
+            Faz parte da família CESAE FC. Dentro e fora do estádio.
+          </p>
+        </header>
+      </div>
+
+      <!-- SECTION CAROUSSEL SLIDS -->
+      <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carouselExampleIndicators"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleIndicators"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleIndicators"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="../assets/img/banner/jogador-slide-1.webp"
+              class="d-block w-100 object-fit-cover"
+              alt="Jogador cesae football a olhar para o céu" />
+            <div
+              class="carousel-caption top-0 bottom-0 d-flex flex-column text-start py-4 membership-plan-caption">
+              <div class="my-auto">
+                <h2
+                  class="membership-section-title display-5 fw-semibold lh-1 mb-3">
+                  Freemium
+                </h2>
+                <p
+                  class="d-inline-block m-0 px-3 py-2 rounded-pill bg-white bg-opacity-25 fs-5">
+                  Grátis
+                </p>
+              </div>
+              <div class="d-flex flex-column flex-sm-row flex-wrap gap-2">
+                <a
+                  href="#beneficios-membro"
+                  class="btn btn-primary rounded-5 px-4 py-3 fw-bold fs-5"
+                  >Mais informações</a
+                >
+                <a
+                  href="#pedido-adesao"
+                  class="btn btn-outline-light rounded-5 px-4 py-3 fw-bold fs-5"
+                  >Cadastre-se agora</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="../assets/img/banner/jogadores-slide-2.webp"
+              class="d-block w-100 object-fit-cover"
+              alt="Três jogadores do Cesae FC" />
+            <div
+              class="carousel-caption top-0 bottom-0 d-flex flex-column text-start py-4 membership-plan-caption">
+              <div class="my-auto">
+                <h2
+                  class="membership-section-title display-5 fw-semibold lh-1 mb-3">
+                  Torne-se Premium
+                </h2>
+                <ul class="list-unstyled d-flex flex-column gap-2 mb-3 fs-5">
+                  <li class="d-flex align-items-center gap-2">
+                    <span aria-hidden="true">✓</span>Acesso antecipado à Black
+                    Friday de 2026 em 26 de novembro.
+                  </li>
+                  <li class="d-flex align-items-center gap-2">
+                    <span aria-hidden="true">✓</span>Acesso antecipado aos
+                    ingressos
+                  </li>
+                  <li class="d-flex align-items-center gap-2">
+                    <span aria-hidden="true">✓</span>Até 10% de futebol do 1.º
+                    time
+                  </li>
+                </ul>
+                <p class="mb-3 fs-5">E muito mais!</p>
+                <p
+                  class="d-inline-block m-0 px-3 py-2 rounded-pill bg-white bg-opacity-25 fs-5">
+                  39,99 € / Ano
+                </p>
+              </div>
+              <div class="d-flex flex-column flex-sm-row flex-wrap gap-2">
+                <a
+                  href="#beneficios-membro"
+                  class="btn btn-primary rounded-5 px-4 py-3 fw-bold fs-5"
+                  >Mais informações</a
+                >
+                <a
+                  href="#pedido-adesao"
+                  class="btn btn-outline-light rounded-5 px-4 py-3 fw-bold fs-5"
+                  >Compre agora</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="../assets/img/banner/stadium-people-slide-3.webp"
+              class="d-block w-100 object-fit-cover"
+              alt="Adeptos a assistirem um jogo do Cesae FC" />
+            <div
+              class="carousel-caption top-0 bottom-0 d-flex flex-column text-start py-4 membership-plan-caption">
+              <div class="my-auto">
+                <h2
+                  class="membership-section-title display-5 fw-semibold lh-1 mb-3">
+                  Membros
+                </h2>
+                <ul class="list-unstyled d-flex flex-column gap-2 mb-3 fs-5">
+                  <li class="d-flex align-items-center gap-2">
+                    <span aria-hidden="true">✓</span>Uma voz e um voto nas
+                    decisões do clube.
+                  </li>
+                  <li class="d-flex align-items-center gap-2">
+                    <span aria-hidden="true">✓</span>Acesso exclusivo ao Estádio
+                    CFC
+                  </li>
+                </ul>
+                <p class="mb-3 fs-5">E muito mais!</p>
+                <p
+                  class="d-inline-block m-0 px-3 py-2 rounded-pill bg-white bg-opacity-25 fs-5">
+                  225€ / Ano
+                </p>
+              </div>
+              <div class="d-flex flex-column flex-sm-row flex-wrap gap-2">
+                <a
+                  href="#beneficios-membro"
+                  class="btn btn-primary rounded-5 px-4 py-3 fw-bold fs-5"
+                  >Mais informações</a
+                >
+                <a
+                  href="#pedido-adesao"
+                  class="btn btn-outline-light rounded-5 px-4 py-3 fw-bold fs-5"
+                  >Torne-se um membro</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+      <div class="container-xxl px-4 py-5 px-lg-5">
+        <!-- SECTION BENEFICIOS DE MEMBRO -->
+        <section
+          id="beneficios-membro"
+          class="mb-5"
+          aria-labelledby="membership-benefits-title">
+          <h2
+            id="membership-benefits-title"
+            class="membership-section-title h2 fw-bold text-uppercase mb-4">
+            Mais perto do teu clube
+          </h2>
+          <div class="d-flex flex-wrap gap-4">
+            <article class="membership-benefit bg-light rounded-3 p-4">
+              <p class="membership-benefit-number fw-bold mb-4">01</p>
+              <h3 class="membership-benefit-title fw-bold mb-3">
+                Prioridade nos jogos
+              </h3>
+              <p class="text-secondary mb-0 fs-5">
+                Vive a emoção da bancada com acesso prioritário a ingressos.
+              </p>
+            </article>
+            <article class="membership-benefit bg-light rounded-3 p-4">
+              <p class="membership-benefit-number fw-bold mb-4">02</p>
+              <h3 class="membership-benefit-title fw-bold mb-3">
+                Vantagens exclusivas
+              </h3>
+              <p class="text-secondary mb-0 fs-5">
+                Desfruta de descontos e acompanha as vantagens para membros.
+              </p>
+            </article>
+            <article class="membership-benefit bg-light rounded-3 p-4">
+              <p class="membership-benefit-number fw-bold mb-4">03</p>
+              <h3 class="membership-benefit-title fw-bold mb-3">
+                Uma só família
+              </h3>
+              <p class="text-secondary mb-0 fs-5">
+                Partilha a paixão pelo CESAE FC e leva o orgulho contigo.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- SECTION PEDIDO DE ADESAO -->
+        <section
+          id="pedido-adesao"
+          class="membership-request rounded-4 p-4 p-lg-5 mb-5">
+          <div class="d-flex flex-column flex-lg-row gap-5">
+            <div class="membership-request-copy">
+              <h2
+                class="membership-section-title display-6 fw-bold text-uppercase mb-4">
+                Começa a tua próxima época
+              </h2>
+              <p class="fs-5 text-secondary">
+                Queres ser membro? Deixa os teus dados para saberes como aderir
+                à família CESAE FC.
+              </p>
+              <div class="mt-5">
+                <p class="small fw-bold text-primary text-uppercase mb-2">
+                  Já és membro?
+                </p>
+                <a
+                  href="../index.html#contactos"
+                  class="text-dark fw-semibold text-decoration-none">
+                  Fala connosco para apoio à tua adesão
+                </a>
+              </div>
+            </div>
+
+            <form
+              id="membership-form"
+              class="membership-form d-flex flex-column gap-3">
+              <div>
+                <label for="member-name" class="form-label fw-bold fs-5"
+                  >Nome completo</label
+                >
+                <input
+                  id="member-name"
+                  name="name"
+                  type="text"
+                  class="form-control py-2 fs-5"
+                  placeholder="O teu nome"
+                  minlength="2"
+                  maxlength="100"
+                  autocomplete="name"
+                  required />
+              </div>
+              <div>
+                <label for="member-email" class="form-label fw-bold fs-5"
+                  >Email</label
+                >
+                <input
+                  id="member-email"
+                  name="email"
+                  type="email"
+                  class="form-control py-2 fs-5"
+                  placeholder="O teu email"
+                  maxlength="254"
+                  autocomplete="email"
+                  required />
+              </div>
+              <div>
+                <label for="member-phone" class="form-label fw-bold fs-5"
+                  >Telemóvel
+                  <span class="text-secondary fw-normal"
+                    >(opcional)</span
+                  ></label
+                >
+                <input
+                  id="member-phone"
+                  name="phone"
+                  type="tel"
+                  class="form-control py-2 fs-5"
+                  placeholder="O teu contacto"
+                  maxlength="20"
+                  autocomplete="tel" />
+              </div>
+              <small class="text-secondary mt-2 fs-5">
+                Ao enviar, autorizo o contacto sobre o meu pedido de adesão.
+              </small>
+              <button
+                type="submit"
+                class="membership-submit btn border-0 text-white fw-bold text-uppercase rounded-pill py-3 mt-2 fs-5">
+                Ser contactado
+              </button>
+            </form>
+          </div>
+        </section>
+
+        <!-- SECTION PERGUNTAS FREQUENTES -->
+        <section
+          class="membership-faq mb-5"
+          aria-labelledby="membership-faq-title">
+          <h2
+            id="membership-faq-title"
+            class="membership-section-title h2 fw-bold text-uppercase mb-4">
+            Antes de entrares em campo
+          </h2>
+          <div class="d-flex flex-column gap-4 fs-5">
+            <article>
+              <h3 class="h5 fw-bold">Como posso tornar-me membro?</h3>
+              <p class="text-secondary mb-0">
+                Preenche o pedido de adesão. A equipa do clube ajuda-te com os
+                próximos passos.
+              </p>
+            </article>
+            <article>
+              <h3 class="h5 fw-bold">Onde posso conhecer as condições?</h3>
+              <p class="text-secondary mb-0">
+                Pede informações sobre os valores, a validade e as condições de
+                adesão antes de confirmares.
+              </p>
+            </article>
+            <article>
+              <h3 class="h5 fw-bold">Preciso de ajuda com a minha adesão?</h3>
+              <p class="text-secondary mb-0">
+                Entra em contacto com o CESAE FC e indica a tua questão. Estamos
+                aqui para ti.
+              </p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <div id="footer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/config.js"></script>
+    <script src="../assets/js/main.js"></script>
+  </body>
 </html>
