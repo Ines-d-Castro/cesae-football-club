@@ -4,74 +4,87 @@
   box-sizing: border-box;  
 }
 .pagina {
-  max-width: 1440px;   /* nunca fica mais larga do que 1440px */
+  max-width: 1280px;   /* nunca fica mais larga do que 1440px */
   margin: 0 auto;      /* "auto" nos lados = fica centrada no ecrã */
   padding: 0 96px;     /* espaço de 96px à esquerda e à direita */
   padding-bottom: 60px; /* espaço na parte de baixo da página */
 }
+
+/* Onde tem Inicio e jogos  */
 .caminho {
   margin-top: 155px;           
   font-size: 12px;            
   text-transform: uppercase; 
   color: #555555;             
 }
+
 a{
   color: inherit;
   text-decoration: none;
 }
+
 h1{
   margin-top: 16px;
   font-size: 64px;
 }
+
 h2{
   margin-top: 40px;
   margin-bottom: 24px;
 }
+
+/* paragrafo embaixo do Cakendario de jogos */
 .frase{
   font-size: 14px;
   margin-top: 20px;
   color: #555555;
 }
 
+/* container das equipas e resultados  */
 .jogo{
   display: flex;
-  height: 228px;
+  height: 160px;
   margin-bottom: 26px;
-  border: 1px solid #e6e6ec;
+  border: 1px solid #555555;
   border-radius: 20px;
-  overflow: hidden;
+  overflow:hidden;
 }
 
-.equipas{
-  flex: 1;                         
+/* parte escura onde estão os clubes  */
+.equipas{     
+  flex: 1;                    
   display: flex;                
   justify-content: space-around;   
   align-items: center;             
   background-color: #080520;      
   color: #ffffff;                  
-  border-radius: 20px;
+  border-radius: 20px 0px 0px;
 }
+
 .nome {
   font-size: 18px;
   font-weight: bold;   
 }
+
 .equipa {
   width: 33%;          
   text-align: center;   
 }
+
+/* container do resultado com a vitoria  */
 .lado {
   width: 200px;               
   display: flex;              
   flex-direction: column;      
   justify-content: center;    
-  align-items: center;         
+  align-items: center; 
   background-color: #ffffff;   
 }
 
 .logo {
   display: block;             /* a imagem passa a ser um bloco, para conseguir centrar com o margin*/
-  width: 96px;
-  margin: 0 auto 18px auto;   /* em cima 0, lados auto (centra), em baixo 18px */
+  width: 60px;
+  margin: auto auto 8px;   /* em cima auto, lados auto (centra), em baixo 8px */
   object-fit: contain;        /* a imagem cabe toda na caixa sem ficar esticada */
 }
 
@@ -88,7 +101,7 @@ h2{
   object-fit: contain;   
 }
 
-
+/* linha colorida entre a competição e data ou terminado */
 .linha {
   width: 50px;
   height: 3px;
@@ -96,13 +109,14 @@ h2{
   background: linear-gradient(to right, #2563eb, #06b6d4, #8b4fb8, #ec008c);
 }
 
-
+/* letras embaixo da linha  */
 .estado {
-  font-size: 13px;
+  font-size: 14px;
   font-weight: bold;
   color: #22d3ee;  
 }
 
+/* o resultado dos jogos  */
 .resultado {
   padding: 10px 40px;           
   border-radius: 50px;          
@@ -119,7 +133,7 @@ h2{
   text-transform: uppercase;
 }
 
-bilhetes {
+.bilhetes {
   font-size: 16px;
   font-weight: bold;
 }
@@ -134,39 +148,10 @@ bilhetes {
   width: 44px;
   margin-bottom: 10px; 
 }
-
+/* Imagem da seta que esta no texto fale conosco */
 .seta {
   width: 12px;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 /*Fale Conosco*/
 .faleConosco {
@@ -196,7 +181,213 @@ margin-bottom: 10px;
   border-radius: 50px;          
   background-color: white;    
   color: #111111;               
-  font-size: 13px;
+  font-size: 16px;
   font-weight: bold;
+}
+
+
+/*------TABLET------ */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+  /* Espaço nos lados da página */
+  .pagina {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  /* Título principal um pouco menor */
+  h1 {
+    font-size: 52px;
+  }
+
+  /* Menos espaço entre as secções */
+  h2 {
+    margin-top: 70px;
+    font-size: 28px;
+  }
+
+  /* Cartão um pouco mais baixo */
+  .jogo {
+    height: 190px;
+  }
+
+  /* Parte branca um pouco mais estreita */
+  .lado {
+    width: 150px;
+  }
+
+  /* Símbolos das equipas  */
+  .logo {
+    width: 72px;
+    height: 72px;
+    margin-bottom: 14px;
+  }
+
+  /* Logótipo da Champions e La liga */
+  .logo-competicao {
+    width: 80px;
+    height: 46px;
+  }
+/* Parte preta  com borda do lado esquerdo e sem borda lado direito */
+.equipas{
+  border-radius: 20px 0px 0px;
+}
+
+  /* Nome das equipas */
+  .nome {
+    font-size: 15px;
+  }
+
+  /* Terminado ou data */
+  .estado {
+    font-size: 11px;
+  }
+
+  /* Etiqueta verde do resultado */
+  .resultado {
+    padding: 8px 28px;
+    font-size: 16px;
+  }
+
+  /* Texto "Bilhetes" */
+  .bilhetes {
+    font-size: 14px;
+  }
+
+  /* Ícone do bilhete */
+  .icone {
+    width: 38px;
+    height: 38px;
+  }
+
+  /* No tablet ainda há espaço: texto e botão continuam LADO A LADO */
+  .faleConosco {
+    padding: 36px 28px;
+  }
+
+  /* Título do banner um pouco mais pequeno */
+  .faleConosco-texto {
+    font-size: 26px;
+  }
+}
+
+/* ------Telemovel------*/
+@media (max-width: 600px) {
+
+  /* Pouco espaço nos lados (o ecrã é estreito) */
+  .pagina {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  /* Menos espaço em cima do caminho "Início / Jogos" */
+  .caminho {
+    margin-top: 150px;
+  }
+
+  /* Título principal pequeno */
+  h1 {
+    font-size: 36px;
+  }
+
+  /* Frase por baixo do título mais perto */
+  .frase {
+    margin-top: 12px;
+  }
+
+  /* Títulos das secções mais pequenos e mais juntos */
+  h2 {
+    margin-top: 48px;
+    margin-bottom: 16px;
+    font-size: 24px;
+  }
+
+  /* Cartão baixo e cantos menos redondos */
+  .jogo {
+    height: 150px;
+    margin-bottom: 16px;
+    border-radius: 14px;
+  }
+
+  /* Parte preta  com borda do lado esquerdo e sem borda lado direito */
+  .equipas {
+    border-radius: 12px 0px 0px;
+  }
+
+  /* Parte branca estreita */
+  .lado {
+    width: 90px;
+  }
+
+  /* Símbolos das equipas pequenos */
+  .logo {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 10px;
+  }
+
+  /* Logótipo da Champions pequeno */
+  .logo-competicao {
+    width: 56px;
+    height: 34px;
+  }
+
+  /* Pequena linha colorida menor e com menos espaço */
+  .linha {
+    width: 36px;
+    margin: 8px auto;
+  }
+
+  /* Nome das equipas pequeno */
+  .nome {
+    font-size: 11px;
+  }
+
+  /* Terminado ou data pequenos */
+  .estado {
+    font-size: 9px;
+  }
+
+  /* Etiqueta verde do resultado pequena */
+  .resultado {
+    padding: 6px 16px;
+    font-size: 13px;
+  }
+
+  /* Vitória ou Empate mais perto da etiqueta */
+  .texto-resultado {
+    margin-top: 8px;
+    font-size: 10px;
+  }
+
+  /* Texto Bilhetes pequeno */
+  .bilhetes {
+    font-size: 12px;
+  }
+
+  /* Ícone do bilhete pequeno */
+  .icone {
+    width: 30px;
+    height: 30px;
+  }
+
+  /* O botão passa para BAIXO do texto */
+  .faleConosco {
+    flex-direction: column;    /* um por baixo do outro */
+    align-items: flex-start;   /* tudo encostado à esquerda */
+    margin-top: 60px;
+    padding: 28px 24px;
+  }
+
+  /* Título do banner pequeno */
+  .faleConosco-texto {
+    font-size: 22px;
+  }
+
+  /* Espaço entre o texto e o botão */
+  .botao {
+    margin-top: 18px;
+  }
 }
 

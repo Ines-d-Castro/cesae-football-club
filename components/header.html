@@ -1,39 +1,76 @@
-<!-- Header Navibar -->
-<nav class="navbar site-header rounded-pill mx-5 mt-3 px-3 px-md-4">
-  <div class="container-fluid p-0 position-relative justify-content-between">
-    <a class="btn games-button rounded-pill d-flex align-items-center gap-2 fs-5"
-       href="/pages/calendar.html">
-      <span class="games-icon rounded-circle"></span>
-      Jogos
-    </a>
+﻿ <!-- Header Navibar -->
+  <nav
+    class="navbar site-header rounded-pill mt-3 px-3 px-md-4">
+    <div class="container-fluid p-0 position-relative justify-content-between">
+      <a
+        class="btn games-button rounded-pill d-flex align-items-center gap-2 fs-5"
+        href="${BASE_PATH}/pages/calendar.html"
+        aria-label="Calendário de jogos">
+        <span class="games-icon rounded-circle"></span>
+        <span class="d-none d-sm-inline">Jogos</span>
+      </a>
 
-    <a class="navbar-brand club-logo position-absolute top-50 start-50 translate-middle m-0"
-   href="/" aria-label="CESAE Football Club">
-  <img src="/assets/img/logos/logotipo-cesae-white.webp" alt="CESAE Football Club">
-</a>
+      <a
+        class="navbar-brand club-logo position-absolute top-50 start-50 translate-middle m-0"
+        href="${BASE_PATH}/"
+        aria-label="CESAE Football Club">
+        <img
+          src="${BASE_PATH}/assets/img/logos/logotipo-cesae-white.webp"
+          alt="CESAE Football Club" />
+      </a>
 
-    <button
-      class="navbar-toggler menu-button border-0 p-0"
-      type="button"
-      data-bs-toggle="collapse"
-      data-bs-target="#navbarMenu"
-      aria-controls="navbarMenu"
-      aria-expanded="false"
-      aria-label="Abrir menu">
-      <img src="/assets/icon/menu-icon.svg" alt="" width="32" height="32">
-    </button>
-  </div>
-</nav>
-
-<!-- Collapse do Header Navibar -->
-
-<div class="collapse mx-5 mt-1 rounded-5" id="navbarMenu">
-  <nav class="container d-flex flex-row justify-content-center align-items-center py-1">
-    <a class="py-2 text-white text-decoration-none fw-bold fs-4" href="/">Início</a>
-    <a class="py-2 text-white text-decoration-none fw-bold fs-4" href="/pages/calendar.html">Calendário de Jogos</a>
-    <a class="py-2 text-white text-decoration-none fw-bold fs-4" href="/pages/membership.html">Sócios</a>
-    <a class="py-2 text-white text-decoration-none fw-bold fs-4" href="/pages/news.html">Notícias</a>
-    <a class="py-2 text-white text-decoration-none fw-bold fs-4" href="/pages/store.html">Loja</a>
-    <a class="py-2 text-white text-decoration-none fw-bold fs-4" href="/pages/history.html">História do Clube</a>
+      <button
+        class="navbar-toggler menu-button border-0 p-0"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarMenu"
+        aria-controls="navbarMenu"
+        aria-expanded="false"
+        aria-label="Abrir menu">
+        <img src="${BASE_PATH}/assets/icon/menu-icon.svg" alt="" width="32" height="32" />
+      </button>
+    </div>
   </nav>
-</div>
+
+  <!-- Collapse do Header Navibar -->
+  <div class="collapse mx-2 mx-md-3 mx-xl-5 mt-1 rounded-5" id="navbarMenu">
+    <nav
+      class="navbar-nav w-100 flex-column flex-lg-row flex-wrap justify-content-center align-items-stretch align-items-lg-center gap-0 gap-xl-5 py-2 px-2"
+      aria-label="Navegação principal">
+      <a
+        class="nav-link px-2 py-2 text-white text-decoration-none text-end text-lg-center fw-bold fs-4"
+        href="${BASE_PATH}/">
+        Início
+      </a>
+
+      <a
+        class="nav-link px-2 py-2 text-white text-decoration-none text-end text-lg-center fw-bold fs-4"
+        href="${BASE_PATH}/pages/calendar.html">
+        Calendário de Jogos
+      </a>
+
+      <a
+        class="nav-link px-2 py-2 text-white text-decoration-none text-end text-lg-center fw-bold fs-4"
+        href="${BASE_PATH}/pages/membership.html">
+        Sócios
+      </a>
+
+      <a
+        class="nav-link px-2 py-2 text-white text-decoration-none text-end text-lg-center fw-bold fs-4"
+        href="${BASE_PATH}/pages/news.html">
+        Notícias
+      </a>
+
+      <a
+        class="nav-link px-2 py-2 text-white text-decoration-none text-end text-lg-center fw-bold fs-4"
+        href="${BASE_PATH}/pages/store.html">
+        Loja
+      </a>
+
+      <a
+        class="nav-link px-2 py-2 text-white text-decoration-none text-end text-lg-center fw-bold fs-4"
+        href="${BASE_PATH}/pages/history.html">
+        História do Clube
+      </a>
+    </nav>
+  </div>

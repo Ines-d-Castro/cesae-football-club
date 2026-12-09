@@ -10,7 +10,7 @@ const homeNews = [
     footer: "Liga Pro Mov",
   },
   {
-    image: `${BASE_PATH}/assets/img/Entrevista-Capitão.png`,
+    image: `${BASE_PATH}/assets/img/entrevista-capitao.png`,
     imageAlt: "Entrevista com o capitão da equipa",
     category: "Media",
     badge: "warning",
@@ -19,7 +19,7 @@ const homeNews = [
     footer: "Flash Interview",
   },
   {
-    image: `${BASE_PATH}/assets/img/Lesão.png`,
+    image: `${BASE_PATH}/assets/img/lesao.png`,
     imageAlt: "Notícia sobre a lesão do jogador Robson",
     category: "Equipa",
     badge: "danger",
@@ -53,7 +53,7 @@ function renderHomeNewsCard(card) {
         </div>
         <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
           <small class="text-body-secondary fs-5">${card.footer}</small>
-          <a href="${BASE_PATH}/pages/news.html#${card}" class="text-primary fw-semibold fs-5">Ler notícia ↗</a>
+          <a href="${BASE_PATH}/pages/news.html#${card}" class="text-primary fw-semibold fs-5">Ler notícia</a>
         </div>
       </article>
     </div>

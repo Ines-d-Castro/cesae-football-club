@@ -7,16 +7,28 @@
     background: linear-gradient(105deg, #2864f5, #00b8c8 48%, #ed00a4);
 }
 
-#navbarMenu .container {
-    gap: 4em;
-    font-size: Large;
-    font-family: var(--font-sport);
+#header {
+    position: fixed;
+    top: 12px;
+    left: 0;
+    right: auto;
+    width: 100%;
+    max-width: 100%;
+    z-index: 1030;
+    box-sizing: border-box;
+    padding-inline: 1rem;
 }
 
-#header {
-  position: fixed;
-  inset: 12px 0 auto;
-  z-index: 1030;
+#header .site-header {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+@media (min-width: 768px) {
+    #header {
+        padding-inline: 3rem;
+    }
 }
 
 .games-button {
@@ -81,4 +93,117 @@
 .menu-button:focus {
     box-shadow: none;
 }
+/* Layout e breakpoints do header */
+#header .site-header {
+    display: flex;
+    min-height: 48px;
+    align-items: center;
+    margin-top: 1rem;
+    padding: .5rem 1rem;
+    border-radius: 999px;
+}
 
+.site-header-content {
+    position: relative;
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.games-button {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    padding: .375rem .75rem;
+    border-radius: 999px;
+}
+
+.games-label {
+    display: none;
+}
+
+.club-logo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin: 0;
+    transform: translate(-50%, -50%);
+}
+
+.menu-button {
+    display: flex;
+    align-items: center;
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+
+.menu-button img {
+    display: block;
+    width: 32px;
+    height: 32px;
+}
+
+#navbarMenu {
+    margin-top: .25rem;
+    border-radius: 2rem;
+}
+
+.site-header-links {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 0;
+    padding: .5rem;
+}
+
+.site-header-link {
+    display: block;
+    padding: .5rem;
+    color: #fff;
+    text-align: right;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+@media (min-width: 768px) {
+    #header .games-label {
+        display: inline;
+    }
+}
+
+@media (min-width: 768px) {
+    #header .site-header {
+        padding-inline: 1rem;
+    }
+}
+
+@media (min-width: 1280px) {
+    .site-header-links {
+        flex-direction: row;
+        align-items: center;
+        gap: 1.5rem;
+    }
+
+    .site-header-link {
+        text-align: center;
+    }
+}
+
+@media (max-width: 375px) {
+    #header { padding-inline: .75rem; }
+    #header .games-label { display: none; }
+}
+
+@media (max-width: 767.98px) {
+    .menu-button img {
+        width: 24px;
+        height: 24px;
+    }
+}

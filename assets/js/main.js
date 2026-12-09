@@ -2,20 +2,19 @@
 async function loadComponent(selector, file) {
     const element = document.querySelector(selector);
 
-    if(!element) return;
+    if (!element) return;
 
-    try{
+    try {
         const response = await fetch(file);
 
-        if(!response.ok) {
+        if (!response.ok) {
             throw new Error(`Erro ao carregar ${file}`);
         }
 
-        const markup = await response.text();
-        element.innerHTML = markup.replace(
-            /(href|src|action|data-foto-src)=(['"])\/(?!\/)/g,
-            (_, attribute, quote) => `${attribute}=${quote}${BASE_PATH}/`,
-        );
+        const markup = (await response.text()).replaceAll("${BASE_PATH}", BASE_PATH);
+
+        element.innerHTML = markup;
+
     } catch (error) {
         console.error(error);
     }
