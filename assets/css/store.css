@@ -11,6 +11,20 @@
   line-height: 1;
 }
 
+.store-search {
+  width: min(100%, 20rem);
+}
+
+.store-search .form-control {
+  border-color: #d7d3df;
+  padding: .65rem 1rem;
+}
+
+.store-search .form-control:focus {
+  border-color: #2864f5;
+  box-shadow: 0 0 0 .2rem rgb(40 100 245 / 15%);
+}
+
 /* DESTAQUE PRINCIPAL DA LOJA */
 .store-hero {
   flex-direction: row;
@@ -70,6 +84,11 @@
 .store-product-item {
   flex: 1 1 18rem;
   max-width: 27rem;
+}
+
+.store-product-item[hidden],
+.store-category[hidden] {
+  display: none !important;
 }
 
 .store-product-card {
@@ -135,6 +154,7 @@
   .store-product-item {
     flex-basis: 100%;
   }
+
 }
 
 @media (max-width: 575.98px) {

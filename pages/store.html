@@ -74,18 +74,29 @@
       </section>
 
       <!-- INTRODUCAO DAS CATEGORIAS -->
-      <section class="store-intro mb-5">
-        <h2 class="store-section-title display-6 fw-bold text-uppercase mb-2">
-          Uma paixão. Todas as formas de a viver.
-        </h2>
-        <p class="text-secondary fs-5 mb-0">
-          Explora os equipamentos, os acessórios e os presentes com as cores do
-          CESAE FC.
-        </p>
+      <section class="store-intro mb-5 d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3">
+        <div>
+          <h2 class="store-section-title display-6 fw-bold text-uppercase mb-2">
+            Uma paixão. Todas as formas de a viver.
+          </h2>
+          <p class="text-secondary fs-5 mb-0">
+            Explora os equipamentos, os acessórios e os presentes com as cores do CESAE FC.
+          </p>
+        </div>
+        <div class="store-search">
+          <label class="visually-hidden" for="store-product-search">Pesquisar produtos</label>
+          <input
+            id="store-product-search"
+            class="form-control rounded-pill"
+            type="search"
+            placeholder="Pesquisar produtos..."
+            autocomplete="off" />
+        </div>
       </section>
 
       <!-- CATEGORIAS E PRODUTOS GERADOS PELO JAVASCRIPT -->
       <div id="store-categories" class="d-flex flex-column gap-5"></div>
+      <p id="store-search-status" class="text-secondary mt-4" aria-live="polite" hidden></p>
     </main>
 
     <!-- FOOTER -->
