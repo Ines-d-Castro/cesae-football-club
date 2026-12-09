@@ -312,7 +312,7 @@ margin-bottom: 10px;
 
   /* Parte preta  com borda do lado esquerdo e sem borda lado direito */
   .equipas {
-    border-radius: 14px 0px 0px;
+    border-radius: 12px 0px 0px;
   }
 
   /* Parte branca estreita */
