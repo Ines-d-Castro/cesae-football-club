@@ -149,14 +149,14 @@ function renderStoreCategory(category) {
 
   return `
     <section id="${category.id}" class="store-category" aria-labelledby="${category.id}-title">
-      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-end gap-3 mb-3">
+      <div class="store-category-heading d-flex flex-column flex-sm-row justify-content-between align-items-sm-end gap-3 mb-3">
         <div>
           <p class="small text-primary fw-bold text-uppercase mb-2">${category.kicker}</p>
           <h2 id="${category.id}-title" class="store-category-title display-6 fw-bold text-uppercase mb-2">${category.title}</h2>
           <p class="text-secondary mb-0">${category.description}</p>
           <span class="store-category-line d-block mt-3"></span>
         </div>
-        <span class="small text-secondary fw-bold text-uppercase">${productCount} produtos</span>
+        <span class="store-category-count small text-secondary fw-bold text-uppercase">${productCount} produtos</span>
       </div>
       <div class="store-product-list d-flex flex-wrap justify-content-center gap-4">
         ${category.products.map((product) => renderStoreProduct(product, category)).join("")}
@@ -170,4 +170,29 @@ const storeCategoriesContainer = document.querySelector("#store-categories");
 
 if (storeCategoriesContainer) {
   storeCategoriesContainer.innerHTML = storeCategories.map(renderStoreCategory).join("");
+
+  const searchInput = document.querySelector("#store-product-search");
+  const searchStatus = document.querySelector("#store-search-status");
+  searchStatus.textContent = "Não foram encontrados produtos com esse nome.";
+
+  searchInput?.addEventListener("input", () => {
+    const query = searchInput.value.trim().toLocaleLowerCase("pt-PT");
+    let matchingProducts = 0;
+
+    storeCategoriesContainer.querySelectorAll(".store-category").forEach((category) => {
+      let visibleProducts = 0;
+
+      category.querySelectorAll(".store-product-item").forEach((product) => {
+        product.hidden = !product.textContent.toLocaleLowerCase("pt-PT").includes(query);
+        if (!product.hidden) visibleProducts++;
+      });
+
+      category.hidden = Boolean(query) && visibleProducts === 0;
+      category.querySelector(".store-category-count").textContent =
+        `${String(visibleProducts).padStart(2, "0")} produtos`;
+      matchingProducts += visibleProducts;
+    });
+
+    searchStatus.hidden = !query || matchingProducts > 0;
+  });
 }
